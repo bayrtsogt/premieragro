@@ -1,4 +1,5 @@
 import type { Field } from 'payload'
+import { autoSlug } from '../hooks/slug'
 
 /** Localized text field */
 export const lt = (name: string, label: string, extra: Partial<Field> = {}): Field =>
@@ -49,3 +50,19 @@ export const iconField = (name = 'icon'): Field => ({
   options: iconOptions,
   defaultValue: 'award',
 })
+
+/** URL-name field: optional in the form, generated from the title when left empty */
+export const slugField = (extra: Partial<Field> = {}): Field =>
+  ({
+    name: 'slug',
+    label: 'URL нэр',
+    type: 'text',
+    unique: true,
+    index: true,
+    admin: {
+      position: 'sidebar',
+      description: 'Хоосон орхивол гарчгаас автоматаар үүснэ (жишээ: shine-medee). Зөвхөн латин үсэг, тоо, зураас.',
+    },
+    hooks: { beforeValidate: [autoSlug('title')] },
+    ...extra,
+  }) as Field

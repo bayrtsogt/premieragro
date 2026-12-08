@@ -146,16 +146,33 @@ export interface UserAuthOperations {
   };
 }
 /**
+ * Мэдээ нэмэх: баруун дээд "Шинээр үүсгэх". Бэлэн болмогц "Нийтлэх" дарна — "Ноорог хадгалах" нь сайтад гаргахгүй.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "news".
  */
 export interface News {
   id: number;
   title: string;
-  slug: string;
+  /**
+   * Хоосон орхивол гарчгаас автоматаар үүснэ (жишээ: shine-medee). Зөвхөн латин үсэг, тоо, зураас.
+   */
+  slug?: string | null;
+  /**
+   * Жижиг шошго, жишээ: Үйл явдал, Сургалт, COP17
+   */
   category?: string | null;
+  /**
+   * Жагсаалт болон нүүр хуудсанд харагдах 1-2 өгүүлбэр
+   */
   excerpt?: string | null;
+  /**
+   * Хэвтээ зураг (≈ 16:10), 1600px орчим өргөнтэй
+   */
   cover?: (number | null) | Media;
+  /**
+   * Гарчиг, жагсаалт, холбоос, зураг нэмэхдээ мөрийн эхэнд "/" бичих эсвэл текстээ сонгоно уу.
+   */
   content?: {
     root: {
       type: string;
@@ -177,6 +194,8 @@ export interface News {
   _status?: ('draft' | 'published') | null;
 }
 /**
+ * Сайтад ашиглагдаж буй бүх зураг. Шинэ зургийг энд эсвэл шууд талбар дээрээс хуулж болно.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "media".
  */
@@ -217,23 +236,34 @@ export interface Media {
   };
 }
 /**
+ * "Бүтээгдэхүүн" хуудсанд харагдах бүтээгдэхүүнүүд. Дарааллыг "Дараалал" тоогоор тогтооно (бага нь эхэнд).
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "products".
  */
 export interface Product {
   id: number;
   title: string;
-  slug: string;
+  /**
+   * Хоосон орхивол гарчгаас автоматаар үүснэ (жишээ: shine-medee). Зөвхөн латин үсэг, тоо, зураас.
+   */
+  slug?: string | null;
   badge?: string | null;
   category: 'feed' | 'seed';
+  /**
+   * Шуудайн зураг, босоо (≈ 2:3), PNG эсвэл JPG
+   */
   image: number | Media;
   description?: string | null;
+  /**
+   * Бага тоо нь эхэнд харагдана
+   */
   order?: number | null;
   updatedAt: string;
   createdAt: string;
 }
 /**
- * Шинэ хуудас үүсгээд "Цэс" хэсгээс холбоос нэмнэ. Хаяг нь /mn/<URL нэр> болно.
+ * Шинэ хуудас үүсгээд "Цэс" хэсгээс "Нэмэлт хуудас" төрлөөр холбоно. Хаяг нь /mn/<URL нэр> болно.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "pages".
@@ -241,7 +271,10 @@ export interface Product {
 export interface Page {
   id: number;
   title: string;
-  slug: string;
+  /**
+   * Хоосон орхивол гарчгаас автоматаар үүснэ (жишээ: shine-medee). Зөвхөн латин үсэг, тоо, зураас.
+   */
+  slug?: string | null;
   eyebrow?: string | null;
   lede?: string | null;
   cover?: (number | null) | Media;
@@ -265,6 +298,8 @@ export interface Page {
   _status?: ('draft' | 'published') | null;
 }
 /**
+ * Сайтын "Холбоо барих" маягтаар ирсэн хүсэлтүүд. Хариу өгсний дараа "Хариу өгсөн"-ийг чагтлаарай.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "messages".
  */
@@ -280,6 +315,8 @@ export interface Message {
   createdAt: string;
 }
 /**
+ * Admin-д нэвтрэх эрхтэй хүмүүс. Шинэ хүн нэмэхдээ и-мэйл, түр нууц үг өгнө.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
@@ -566,6 +603,8 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
   createdAt?: T;
 }
 /**
+ * Сайтын нүүр хуудасны текст, тоо, зургууд. Дээрх табуудаар хэсэг хэсгээр нь засна.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "home".
  */
@@ -575,7 +614,26 @@ export interface Home {
   heroTitle: string;
   heroSub?: string | null;
   heroCta?: string | null;
-  heroCtaHref?: string | null;
+  /**
+   * Товч дарахад очих хуудас
+   */
+  heroCtaHref?:
+    | (
+        | '/'
+        | '#services'
+        | '#contact'
+        | '/products'
+        | '/fodder'
+        | '/cop17'
+        | '/news'
+        | '/about'
+        | '/about#advisors'
+        | '/contact'
+      )
+    | null;
+  /**
+   * MP4 эсвэл WebM, 10 MB-аас бага. Хоосон орхивол анхны бичлэг тоглоно.
+   */
   heroVideo?: (number | null) | Media;
   heroStats?:
     | {
@@ -598,7 +656,23 @@ export interface Home {
         category?: string | null;
         heading?: string | null;
         desc?: string | null;
-        href?: string | null;
+        /**
+         * Товч дарахад очих хуудас
+         */
+        href?:
+          | (
+              | '/'
+              | '#services'
+              | '#contact'
+              | '/products'
+              | '/fodder'
+              | '/cop17'
+              | '/news'
+              | '/about'
+              | '/about#advisors'
+              | '/contact'
+            )
+          | null;
         image?: (number | null) | Media;
         id?: string | null;
       }[]
@@ -609,6 +683,9 @@ export interface Home {
     | {
         heading: string;
         body?: string | null;
+        /**
+         * Хэвтээ зураг (≈ 16:9)
+         */
         image?: (number | null) | Media;
         id?: string | null;
       }[]
@@ -637,6 +714,8 @@ export interface Home {
   createdAt?: string | null;
 }
 /**
+ * Бүтээгдэхүүн хуудасны дээд хэсэг ба багцын мэдээлэл. Бүтээгдэхүүнүүдийг өөрсдийг нь "Бүтээгдэхүүн" цэснээс засна.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "products-page".
  */
@@ -671,7 +750,23 @@ export interface ProductsPage {
       }[]
     | null;
   packageCta?: string | null;
-  packageCtaHref?: string | null;
+  /**
+   * Товч дарахад очих хуудас
+   */
+  packageCtaHref?:
+    | (
+        | '/'
+        | '#services'
+        | '#contact'
+        | '/products'
+        | '/fodder'
+        | '/cop17'
+        | '/news'
+        | '/about'
+        | '/about#advisors'
+        | '/contact'
+      )
+    | null;
   chipAll?: string | null;
   chipFeed?: string | null;
   chipSeed?: string | null;
@@ -681,6 +776,8 @@ export interface ProductsPage {
   createdAt?: string | null;
 }
 /**
+ * "Тэжээл тарьяа" хуудасны агуулга.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "fodder".
  */
@@ -765,6 +862,8 @@ export interface Fodder {
   createdAt?: string | null;
 }
 /**
+ * COP17 хуудасны агуулга.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "cop17".
  */
@@ -815,6 +914,8 @@ export interface Cop17 {
   createdAt?: string | null;
 }
 /**
+ * "Бидний тухай" хуудасны агуулга.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "about".
  */
@@ -899,6 +1000,8 @@ export interface About {
   createdAt?: string | null;
 }
 /**
+ * "Холбоо барих" хуудас болон маягтын бичвэрүүд. Утас, хаяг, и-мэйлийг "Сайтын тохиргоо"-ноос засна.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "contact-page".
  */
@@ -924,6 +1027,8 @@ export interface ContactPage {
   createdAt?: string | null;
 }
 /**
+ * Мэдээний жагсаалт хуудасны гарчиг ба товчны бичвэрүүд. Мэдээг өөрсдийг нь "Мэдээ мэдээлэл"-ээс нэмнэ.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "news-page".
  */
@@ -941,7 +1046,7 @@ export interface NewsPage {
   createdAt?: string | null;
 }
 /**
- * Сайтын дээд болон доод цэсийг эндээс засна.
+ * Сайтын дээд болон доод цэс. "Нэмэх" товчоор мөр нэмж, ⋮⋮ тэмдгээс чирж дарааллыг солино. Нэрийг хэл бүрээр (баруун дээд "Агуулгын хэл") тусад нь бичнэ.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "navigation".
@@ -955,7 +1060,20 @@ export interface Navigation {
     | {
         label: string;
         type?: ('path' | 'page' | 'external') | null;
-        path?: string | null;
+        path?:
+          | (
+              | '/'
+              | '#services'
+              | '#contact'
+              | '/products'
+              | '/fodder'
+              | '/cop17'
+              | '/news'
+              | '/about'
+              | '/about#advisors'
+              | '/contact'
+            )
+          | null;
         page?: (number | null) | Page;
         url?: string | null;
         newTab?: boolean | null;
@@ -966,7 +1084,20 @@ export interface Navigation {
     | {
         label: string;
         type?: ('path' | 'page' | 'external') | null;
-        path?: string | null;
+        path?:
+          | (
+              | '/'
+              | '#services'
+              | '#contact'
+              | '/products'
+              | '/fodder'
+              | '/cop17'
+              | '/news'
+              | '/about'
+              | '/about#advisors'
+              | '/contact'
+            )
+          | null;
         page?: (number | null) | Page;
         url?: string | null;
         newTab?: boolean | null;
@@ -977,6 +1108,8 @@ export interface Navigation {
   createdAt?: string | null;
 }
 /**
+ * Лого, холбоо барих мэдээлэл, хөл хэсэг, харилцагчдын лого — бүх хуудсанд нийтлэг хэсгүүд.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "settings".
  */

@@ -4,7 +4,14 @@ import type { CollectionConfig } from 'payload'
 export const Messages: CollectionConfig = {
   slug: 'messages',
   labels: { singular: 'Ирсэн мессеж', plural: 'Ирсэн мессежүүд' },
-  admin: { useAsTitle: 'name', group: 'Харилцагч', defaultColumns: ['name', 'email', 'phone', 'createdAt', 'handled'] },
+  admin: {
+    useAsTitle: 'name',
+    group: 'Харилцагч',
+    defaultColumns: ['name', 'email', 'phone', 'createdAt', 'handled'],
+    description: 'Сайтын "Холбоо барих" маягтаар ирсэн хүсэлтүүд. Хариу өгсний дараа "Хариу өгсөн"-ийг чагтлаарай.',
+    hideAPIURL: true,
+  },
+  defaultSort: '-createdAt',
   access: {
     create: () => true, // public contact form
     read: ({ req }) => Boolean(req.user),

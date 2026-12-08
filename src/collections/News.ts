@@ -1,11 +1,18 @@
 import type { CollectionConfig } from 'payload'
-import { img, lt, lta } from '../fields/helpers'
+import { img, lt, lta, slugField } from '../fields/helpers'
 import { revalidateAfterChange, revalidateAfterDelete } from '../hooks/revalidate'
 
 export const News: CollectionConfig = {
   slug: 'news',
   labels: { singular: 'Мэдээ', plural: 'Мэдээ мэдээлэл' },
-  admin: { useAsTitle: 'title', group: 'Агуулга', defaultColumns: ['title', 'publishedAt', '_status'] },
+  admin: {
+    useAsTitle: 'title',
+    group: 'Агуулга',
+    defaultColumns: ['title', 'publishedAt', '_status'],
+    description: 'Мэдээ нэмэх: баруун дээд "Шинээр үүсгэх". Бэлэн болмогц "Нийтлэх" дарна — "Ноорог хадгалах" нь сайтад гаргахгүй.',
+    hideAPIURL: true,
+    preview: (doc, { locale }) => `/${locale || 'mn'}/news/${doc.slug}`,
+  },
   versions: { drafts: true },
   access: {
     read: ({ req }) => (req.user ? true : { _status: { equals: 'published' } }),
@@ -14,11 +21,11 @@ export const News: CollectionConfig = {
   hooks: { afterChange: [revalidateAfterChange], afterDelete: [revalidateAfterDelete] },
   fields: [
     lt('title', 'Гарчиг', { required: true }),
-    { name: 'slug', label: 'URL нэр (латин, жишээ: cop17-oroltsoo)', type: 'text', required: true, unique: true, index: true },
-    lt('category', 'Ангилал (жишээ: Үйл явдал)'),
-    lta('excerpt', 'Товч тайлбар'),
-    img('cover', 'Нүүр зураг'),
-    { name: 'content', label: 'Агуулга', type: 'richText', localized: true },
+    slugField(),
+    lt('category', 'Ангилал', { admin: { description: 'Жижиг шошго, жишээ: Үйл явдал, Сургалт, COP17' } }),
+    lta('excerpt', 'Товч тайлбар', { admin: { description: 'Жагсаалт болон нүүр хуудсанд харагдах 1-2 өгүүлбэр' } }),
+    img('cover', 'Нүүр зураг', { admin: { description: 'Хэвтээ зураг (≈ 16:10), 1600px орчим өргөнтэй' } }),
+    { name: 'content', label: 'Агуулга', type: 'richText', localized: true, admin: { description: 'Гарчиг, жагсаалт, холбоос, зураг нэмэхдээ мөрийн эхэнд "/" бичих эсвэл текстээ сонгоно уу.' } },
     {
       name: 'publishedAt',
       label: 'Нийтэлсэн огноо',

@@ -3,7 +3,7 @@ import type { CollectionConfig } from 'payload'
 export const Media: CollectionConfig = {
   slug: 'media',
   labels: { singular: 'Зураг / файл', plural: 'Зураг, файлууд' },
-  admin: { group: 'Агуулга' },
+  admin: { group: 'Агуулга', hideAPIURL: true, description: 'Сайтад ашиглагдаж буй бүх зураг. Шинэ зургийг энд эсвэл шууд талбар дээрээс хуулж болно.' },
   access: { read: () => true },
   fields: [
     { name: 'alt', label: 'Тайлбар текст (alt)', type: 'text', localized: true },

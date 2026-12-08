@@ -2,10 +2,62 @@ import type { Field, GlobalConfig } from 'payload'
 import { heroGroup, iconField, img, lt, lta, paragraphs } from '../fields/helpers'
 import { revalidateAfterChange } from '../hooks/revalidate'
 
+/** Where each global is shown on the site — used by the "Сайт дээр харах" button */
+const PREVIEW_PATH: Record<string, string> = {
+  home: '',
+  'products-page': '/products',
+  fodder: '/fodder',
+  cop17: '/cop17',
+  about: '/about',
+  'contact-page': '/contact',
+  'news-page': '/news',
+  navigation: '',
+  settings: '',
+}
+
+const DESCRIPTIONS: Record<string, string> = {
+  home: 'Сайтын нүүр хуудасны текст, тоо, зургууд. Дээрх табуудаар хэсэг хэсгээр нь засна.',
+  'products-page': 'Бүтээгдэхүүн хуудасны дээд хэсэг ба багцын мэдээлэл. Бүтээгдэхүүнүүдийг өөрсдийг нь "Бүтээгдэхүүн" цэснээс засна.',
+  fodder: '"Тэжээл тарьяа" хуудасны агуулга.',
+  cop17: 'COP17 хуудасны агуулга.',
+  about: '"Бидний тухай" хуудасны агуулга.',
+  'contact-page': '"Холбоо барих" хуудас болон маягтын бичвэрүүд. Утас, хаяг, и-мэйлийг "Сайтын тохиргоо"-ноос засна.',
+  'news-page': 'Мэдээний жагсаалт хуудасны гарчиг ба товчны бичвэрүүд. Мэдээг өөрсдийг нь "Мэдээ мэдээлэл"-ээс нэмнэ.',
+  settings: 'Лого, холбоо барих мэдээлэл, хөл хэсэг, харилцагчдын лого — бүх хуудсанд нийтлэг хэсгүүд.',
+}
+
+/** Pages of the site a button or menu item can point to (shown as a dropdown instead of a raw URL) */
+const PAGE_OPTIONS = [
+      { label: 'Нүүр хуудас', value: '/' },
+      { label: 'Нүүр — Үйл ажиллагаа хэсэг', value: '#services' },
+      { label: 'Нүүр — Холбоо барих хэсэг', value: '#contact' },
+      { label: 'Бүтээгдэхүүн', value: '/products' },
+      { label: 'Тэжээл тарьяа', value: '/fodder' },
+      { label: 'COP17', value: '/cop17' },
+      { label: 'Мэдээ', value: '/news' },
+      { label: 'Бидний тухай', value: '/about' },
+      { label: 'Бидний тухай — Зөвлөхүүд', value: '/about#advisors' },
+      { label: 'Холбоо барих', value: '/contact' },
+    ]
+
+const pagePath = (name: string, label: string, defaultValue: string): Field => ({
+  name,
+  label,
+  type: 'select',
+  options: PAGE_OPTIONS,
+  defaultValue,
+  admin: { description: 'Товч дарахад очих хуудас' },
+})
+
 const common = (slug: string, label: string, group: string, fields: Field[], description?: string): GlobalConfig => ({
   slug,
   label,
-  admin: { group, description },
+  admin: {
+    group,
+    description: description || DESCRIPTIONS[slug],
+    hideAPIURL: true,
+    preview: (_doc, { locale }) => `/${locale || 'mn'}${PREVIEW_PATH[slug] ?? ''}`,
+  },
   access: { read: () => true },
   hooks: { afterChange: [revalidateAfterChange] },
   fields,
@@ -15,20 +67,21 @@ const linkFields: Field[] = [
   lt('label', 'Нэр', { required: true }),
   {
     name: 'type',
-    label: 'Холбоосын төрөл',
+    label: 'Хаашаа холбох вэ?',
     type: 'radio',
     defaultValue: 'path',
     options: [
-      { label: 'Сайтын хаяг', value: 'path' },
-      { label: 'Нэмэлт хуудас', value: 'page' },
-      { label: 'Гадаад холбоос', value: 'external' },
+      { label: 'Сайтын үндсэн хуудас', value: 'path' },
+      { label: 'Миний үүсгэсэн нэмэлт хуудас', value: 'page' },
+      { label: 'Өөр сайт (Facebook гэх мэт)', value: 'external' },
     ],
     admin: { layout: 'horizontal' },
   },
   {
     name: 'path',
-    label: 'Хаяг (жишээ: /products, /news, #services)',
-    type: 'text',
+    label: 'Хуудас',
+    type: 'select',
+    options: PAGE_OPTIONS,
     admin: { condition: (_, s) => s?.type === 'path' },
   },
   {
@@ -68,7 +121,7 @@ export const Navigation = common(
       fields: linkFields,
     },
   ],
-  'Сайтын дээд болон доод цэсийг эндээс засна.',
+  'Сайтын дээд болон доод цэс. "Нэмэх" товчоор мөр нэмж, ⋮⋮ тэмдгээс чирж дарааллыг солино. Нэрийг хэл бүрээр (баруун дээд "Агуулгын хэл") тусад нь бичнэ.',
 )
 
 export const SiteSettings = common('settings', 'Сайтын тохиргоо', 'Тохиргоо', [
@@ -139,14 +192,14 @@ export const HomePage = common('home', 'Нүүр хуудас', 'Хуудсуу�
     type: 'tabs',
     tabs: [
       {
-        label: 'Hero',
+        label: 'Дээд хэсэг',
         fields: [
           lt('heroKicker', 'Жижиг гарчиг'),
           lta('heroTitle', 'Гарчиг', { required: true }),
           lta('heroSub', 'Дэд гарчиг'),
           lt('heroCta', 'Товчны бичиг'),
-          { name: 'heroCtaHref', label: 'Товчны холбоос', type: 'text', defaultValue: '#contact' },
-          img('heroVideo', 'Арын бичлэг (webm/mp4, хоосон бол анхны бичлэг)'),
+          pagePath('heroCtaHref', 'Товч дарахад очих хуудас', '#contact'),
+          img('heroVideo', 'Арын бичлэг', { admin: { description: 'MP4 эсвэл WebM, 10 MB-аас бага. Хоосон орхивол анхны бичлэг тоглоно.' } }),
           {
             name: 'heroStats',
             label: 'Тоон үзүүлэлтүүд',
@@ -180,7 +233,7 @@ export const HomePage = common('home', 'Нүүр хуудас', 'Хуудсуу�
               lt('category', 'Ангилал'),
               lt('heading', 'Гарчиг'),
               lta('desc', 'Тайлбар'),
-              { name: 'href', label: 'Холбоос (/products гэх мэт)', type: 'text' },
+              pagePath('href', 'Карт дарахад очих хуудас', '/products'),
               img('image', 'Зураг'),
             ],
           },
@@ -195,7 +248,7 @@ export const HomePage = common('home', 'Нүүр хуудас', 'Хуудсуу�
             name: 'services',
             label: 'Чиглэлүүд',
             type: 'array',
-            fields: [lt('heading', 'Гарчиг', { required: true }), lta('body', 'Тайлбар'), img('image', 'Зураг')],
+            fields: [lt('heading', 'Гарчиг', { required: true }), lta('body', 'Тайлбар'), img('image', 'Зураг', { admin: { description: 'Хэвтээ зураг (≈ 16:9)' } })],
           },
         ],
       },
@@ -243,7 +296,7 @@ export const ProductsPage = common('products-page', 'Бүтээгдэхүүн х
     fields: [iconField(), lt('title', 'Гарчиг'), lta('body', 'Тайлбар')],
   },
   lt('packageCta', 'Товчны бичиг'),
-  { name: 'packageCtaHref', label: 'Товчны холбоос', type: 'text', defaultValue: '/fodder' },
+  pagePath('packageCtaHref', 'Товч дарахад очих хуудас', '/fodder'),
   lt('chipAll', 'Шүүлтүүр: Бүгд'),
   lt('chipFeed', 'Шүүлтүүр: Тэжээл'),
   lt('chipSeed', 'Шүүлтүүр: Үр'),

@@ -1,5 +1,5 @@
 import type { CollectionConfig } from 'payload'
-import { img, lt, lta } from '../fields/helpers'
+import { img, lt, lta, slugField } from '../fields/helpers'
 import { revalidateAfterChange, revalidateAfterDelete } from '../hooks/revalidate'
 
 /** Free-form pages the admin can create and link from the menu: /mn/<slug> */
@@ -9,7 +9,9 @@ export const Pages: CollectionConfig = {
   admin: {
     useAsTitle: 'title',
     group: 'Агуулга',
-    description: 'Шинэ хуудас үүсгээд "Цэс" хэсгээс холбоос нэмнэ. Хаяг нь /mn/<URL нэр> болно.',
+    description: 'Шинэ хуудас үүсгээд "Цэс" хэсгээс "Нэмэлт хуудас" төрлөөр холбоно. Хаяг нь /mn/<URL нэр> болно.',
+    hideAPIURL: true,
+    preview: (doc, { locale }) => `/${locale || 'mn'}/${doc.slug}`,
   },
   versions: { drafts: true },
   access: {
@@ -18,19 +20,12 @@ export const Pages: CollectionConfig = {
   hooks: { afterChange: [revalidateAfterChange], afterDelete: [revalidateAfterDelete] },
   fields: [
     lt('title', 'Гарчиг', { required: true }),
-    {
-      name: 'slug',
-      label: 'URL нэр (латин)',
-      type: 'text',
-      required: true,
-      unique: true,
-      index: true,
+    slugField({
       validate: (v: unknown) =>
-        typeof v === 'string' && /^[a-z0-9-]+$/.test(v) &&
-        !['products', 'fodder', 'cop17', 'about', 'contact', 'news'].includes(v)
+        !v || (typeof v === 'string' && !['products', 'fodder', 'cop17', 'about', 'contact', 'news', 'admin', 'api', 'next'].includes(v))
           ? true
-          : 'Зөвхөн жижиг латин үсэг, тоо, зураас. Үндсэн хуудасны нэр давхардахгүй.',
-    },
+          : 'Энэ нэр сайтын үндсэн хуудастай давхцаж байна. Өөр нэр оруулна уу.',
+    }),
     lt('eyebrow', 'Жижиг гарчиг'),
     lta('lede', 'Тайлбар'),
     img('cover', 'Зураг'),
