@@ -62,8 +62,7 @@ export default buildConfig({
       // keep the DB schema identical with and without Blob (local dev vs Vercel)
       alwaysInsertFields: true,
       // serve images straight from the Vercel Blob CDN instead of proxying through /api/media
-      disablePayloadAccessControl: true,
-      collections: { media: true },
+      collections: { media: { disablePayloadAccessControl: true } },
       token: process.env.BLOB_READ_WRITE_TOKEN || '',
     }),
   ],
