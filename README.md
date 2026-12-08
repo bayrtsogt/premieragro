@@ -27,7 +27,7 @@
 Шаардлага: Node.js 20.9+ (22 зөвлөнө), Docker (эсвэл өөрийн Postgres).
 
 ```bash
-cp .env.example .env          # PAYLOAD_SECRET-ийг өөрчил
+cp .env.example .env
 npm install
 npm run db:up                 # Postgres (docker)
 npm run migrate               # хүснэгтүүд үүсгэнэ
@@ -37,21 +37,20 @@ npm run dev                   # http://localhost:3000/mn , http://localhost:3000
 
 ## Vercel + Neon дээр байршуулах
 
-1. **Neon** (neon.tech) → шинэ project → *Connection string*-ийг **Pooled** сонголтоор хуулна.
-2. **Vercel** → *Add New Project* → энэ GitHub repo-г import хийнэ.
-3. **Storage → Blob** үүсгээд project-той холбоно (`BLOB_READ_WRITE_TOKEN` автоматаар нэмэгдэнэ). Vercel-ийн файлын систем зөвхөн уншигддаг тул зураг upload-д заавал хэрэгтэй.
-4. *Settings → Environment Variables*:
-   - `DATABASE_URL` — Neon pooled connection string
-   - `PAYLOAD_SECRET` — урт санамсаргүй тэмдэгт мөр (`openssl rand -hex 32`)
-   - `NEXT_PUBLIC_SERVER_URL` — `https://premieragro.mn`
-5. Deploy. `vercel-build` скрипт эхлээд `payload migrate` ажиллуулаад дараа нь build хийнэ.
-6. **Анхны агуулга (нэг удаа)** — өөрийн компьютерээс production өгөгдлийн сан руу:
-   ```bash
-   DATABASE_URL="<neon string>" BLOB_READ_WRITE_TOKEN="<token>" PAYLOAD_SECRET="<same secret>" npm run seed
+1. **Vercel** → *Add New → Project* → энэ GitHub repo-г import → Deploy.
+2. Project → **Storage**:
+   - **Create Database → Neon** → project-той холбоно (`DATABASE_URL` автоматаар нэмэгдэнэ).
+   - **Create → Blob** → project-той холбоно (`BLOB_READ_WRITE_TOKEN` автоматаар нэмэгдэнэ). Vercel-ийн файлын систем зөвхөн уншигддаг тул зураг upload хийхэд заавал хэрэгтэй.
+3. **Redeploy** хийнэ. `vercel-build` скрипт эхлээд `payload migrate`, дараа нь build ажиллуулна.
+4. `https://<domain>/admin` руу орж **анхны admin хэрэглэгчийг** өөрийн и-мэйл, нууц үгээр үүсгэнэ.
+5. **Анхны агуулга (нэг удаа):** admin-д нэвтэрсэн хэвээр хөтчийн console дээр:
+   ```js
+   await fetch('/next/seed', { method: 'POST' }).then(r => r.json())   // { ok: true }
    ```
-   Дараа нь Vercel дээр **Redeploy** хийнэ (эсвэл admin-аас аль нэг хуудсыг хадгална).
-7. `https://<domain>/admin` руу орж seed-ийн хэвлэсэн нууц үгээр нэвтэрч **нууц үгээ солино**.
-8. Домэйн: Vercel → *Settings → Domains* → `premieragro.mn`.
+   Анхны сайтын бүх текст, зураг, бүтээгдэхүүн, цэс гурван хэлээр орно (~1 минут).
+6. Домэйн: Vercel → *Settings → Domains* → `premieragro.mn`.
+
+`PAYLOAD_SECRET` тохируулаагүй бол `DATABASE_URL`-ээс автоматаар гаргана. Тусад нь тохируулах бол `openssl rand -hex 32`. Тохируулсны дараа өөрчилбөл бүх хэрэглэгч дахин нэвтрэх шаардлагатай болно.
 
 ## Өгөгдлийн бүтэц өөрчлөх (developer)
 

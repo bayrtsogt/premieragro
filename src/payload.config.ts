@@ -3,6 +3,7 @@ import { lexicalEditor } from '@payloadcms/richtext-lexical'
 import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'
 import { en } from '@payloadcms/translations/languages/en'
 import { ru } from '@payloadcms/translations/languages/ru'
+import { createHash } from 'crypto'
 import path from 'path'
 import { buildConfig } from 'payload'
 import sharp from 'sharp'
@@ -19,6 +20,12 @@ import { migrations } from './migrations'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
+
+// Vercel's Neon integration provides DATABASE_URL (Neon may also name it POSTGRES_URL).
+const databaseUrl = process.env.DATABASE_URL || process.env.POSTGRES_URL || ''
+// If PAYLOAD_SECRET is not set, derive a stable secret from the database credentials
+// (anyone who can read DATABASE_URL already controls the data). Set PAYLOAD_SECRET explicitly to override.
+const secret = process.env.PAYLOAD_SECRET || createHash('sha256').update(`payload-secret:${databaseUrl}`).digest('hex')
 
 export default buildConfig({
   serverURL: process.env.NEXT_PUBLIC_SERVER_URL || '',
@@ -40,10 +47,10 @@ export default buildConfig({
   collections: [News, Products, Pages, Media, Messages, Users],
   globals: allGlobals,
   editor: lexicalEditor(),
-  secret: process.env.PAYLOAD_SECRET || '',
+  secret,
   typescript: { outputFile: path.resolve(dirname, 'payload-types.ts') },
   db: postgresAdapter({
-    pool: { connectionString: process.env.DATABASE_URL || '' },
+    pool: { connectionString: databaseUrl },
     // Schema changes always go through migrations (npm run migrate:create / npm run migrate), see README.
     push: false,
     prodMigrations: migrations,
