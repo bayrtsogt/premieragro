@@ -1,0 +1,410 @@
+{
+ "meta": {
+  "title": "Premier Agro — Feed and seed supply",
+  "description": "Authorized supplier of certified animal feed and crop seed for Mongolia's livestock and cropping sectors."
+ },
+ "common": {
+  "brand": "Premier Agro",
+  "brandSub": "AGRICULTURAL PRODUCTS\nFEED AND SEED SUPPLY",
+  "nav": {
+   "activities": "Activities",
+   "products": "Products",
+   "about": "About",
+   "contact": "Contact",
+   "fodder": "Let's Grow Fodder",
+   "cop17": "COP17"
+  },
+  "footer": {
+   "activities": "Activities",
+   "about": "About",
+   "contact": "Contact",
+   "copyright": "© 2026 Пример агро ХХК · Premier Agro LLC",
+   "membershipLabel": "MEMBERSHIP",
+   "membershipText": "Platinum member of the Mongolian National Chamber of Commerce and Industry"
+  }
+ },
+ "home": {
+  "heroKicker": "AGRICULTURAL PRODUCTS",
+  "heroTitle": "Feed and seed supply",
+  "heroSub": "Supplying certified feed and seed to Mongolia's livestock and crop sectors for over 10 years.",
+  "heroCta": "Work with us",
+  "clientsMarqueeCaption": "Working with Mongolia's leading agricultural enterprises",
+  "statement": [
+   "Certified seed",
+   "Quality feed",
+   "Expert advice"
+  ],
+  "statementLede": "Planting plans, printed guides, agronomist advice and laboratory testing — our services come with the product.",
+  "statementCards": [
+   {
+    "category": "CATALOG",
+    "heading": "Products",
+    "desc": "Five core product categories."
+   },
+   {
+    "category": "ACTIVITIES",
+    "heading": "Let's Grow Fodder",
+    "desc": "Teaching herders in three provinces to grow their own fodder."
+   },
+   {
+    "category": "SUPPORT",
+    "heading": "Our advisors",
+    "desc": "On-staff advisors — doctors of agricultural science and livestock specialists."
+   }
+  ],
+  "teamTagline": "Behind every reliable shipment stands a team that works as one.",
+  "contactCta": "Send an email",
+  "servicesHeading": "What we do",
+  "servicesIntro": "From crop seed to vegetable exports — five core lines of business.",
+  "services": [
+   {
+    "heading": "Import of crop seed",
+    "body": "Certified seed imported from internationally certified producers, with variety advice matched to field conditions.",
+    "image": "/images/panel-grain.jpg"
+   },
+   {
+    "heading": "Import of animal feed",
+    "body": "Compound feed from internationally certified producers, adapted to Mongolia's extreme climate and local livestock.",
+    "image": "/images/panel-feed.jpg"
+   },
+   {
+    "heading": "Crop farming",
+    "body": "We farm our own land using modern methods grounded in agricultural research, and share our field results openly.",
+    "image": "/images/panel-machinery.jpg"
+   },
+   {
+    "heading": "Import of food products",
+    "body": "Enriched wheat flour and refined sugar from internationally certified producers, supplied across Mongolia.",
+    "image": "/images/panel-food.jpg"
+   },
+   {
+    "heading": "Export of vegetables",
+    "body": "Mongolian-grown vegetables taken to export markets, widening sales opportunities for growers.",
+    "image": "/images/panel-vegetables.jpg"
+   }
+  ],
+  "teamHeading": "Our team",
+  "teamIntro": "A reliable supply chain rests on a single team.",
+  "consultantsHeading": "In-house consultants",
+  "aboutTitle": "Guaranteed supply, expert advice",
+  "stat1": "Years in the market",
+  "stat2": "Lines of business",
+  "stat3": "Markets served",
+  "aboutBody1": "We work with internationally certified producers to supply feed and seed adapted to Mongolian livestock and cropping conditions, and have done so for over 10 years.",
+  "contactTitle": "Let's work together",
+  "ck1": "Address",
+  "ck2": "Phone",
+  "ck3": "Email",
+  "cv1": "Premium Palace, Ikh Toiruu, Khoroo 5, Chingeltei District, Ulaanbaatar, Mongolia",
+  "stat4": "herders trained"
+ },
+ "about": {
+  "eyebrow": "About us",
+  "title": "Not volume, but assurance",
+  "intro": "For over ten years, we've led the import of grain and animal feed in Mongolia — treating supply assurance as our top priority.",
+  "directorMessage": [
+   "Dear valued clients and partners,",
+   "For more than 10 years, we have operated steadily in Mongolia's grain and animal feed sector, remaining a reliable supplier to our market.",
+   "For us, success is never measured by volume alone. What matters most is quality, assurance, and stability.",
+   "We supply certified seed for every type of crop grown for fodder in line with the relevant standards and quality requirements, and we bring animal feed products to market tailored to Mongolia's climate, livestock characteristics, and herders' needs.",
+   "At the same time, we aim to be more than just a supplier — we want to contribute to the sustainable development of our industry. To make a real contribution against desertification and pasture degradation in Mongolia, we launched the “Let's Grow Fodder” movement on our own initiative and funding, running hands-on fodder-growing training for herders in Arkhangai, Töv and Dundgovi provinces.",
+   "We believe that every herder being able to grow their own fodder is a crucial step toward easing pressure on pastureland and securing the long-term stability of livestock farming.",
+   "Going forward, we will continue to uphold quality, assurance, and responsibility, and to work toward making a real contribution to the development of Mongolia's livestock sector.",
+   "Thank you to everyone who trusts and works with us.",
+   "Sincerely,"
+  ],
+  "directorName": "Ya. Batjargal",
+  "directorRole": "General Director",
+  "advisorsHeading": "Our advisors",
+  "advisors": [
+   {
+    "name": "T. Khishigbuyan",
+    "credentials": [
+     "Doctor of Agricultural Sciences",
+     "Lecturer, Mongolian University of Life Sciences",
+     "Rangeland researcher and agronomist"
+    ]
+   },
+   {
+    "name": "A. Erdenechimeg",
+    "credentials": [
+     "Doctor of Agricultural Sciences",
+     "Lecturer, Mongolian University of Life Sciences",
+     "Feed and rangeland researcher"
+    ]
+   },
+   {
+    "name": "N. Sukhbaatar",
+    "credentials": [
+     "Doctor of Agricultural Sciences",
+     "Lecturer, Mongolian University of Life Sciences"
+    ]
+   },
+   {
+    "name": "D. Narantsetseg",
+    "credentials": [
+     "Leading Livestock Specialist"
+    ]
+   }
+  ],
+  "fodderHeading": "“Let's Grow Fodder”",
+  "fodderParagraphs": [
+   "On our own initiative and with our own funding, we run the “Let's Grow Fodder” movement, teaching herders in Arkhangai, Töv and Dundgovi provinces to grow their own feed. We visit each household's winter camp to train in practice, and supply certified seed of the highest quality.",
+   "In the first years, herders began by planting in the manure ground of their winter shelters. Today they are buying small-scale machinery and independently cropping more than five hectares. That progression is the real measure of our work."
+  ],
+  "fodderStats": [
+   {
+    "value": "3",
+    "label": "provinces"
+   },
+   {
+    "value": "5+",
+    "label": "ha"
+   },
+   {
+    "value": "100%",
+    "label": "self-funded"
+   }
+  ],
+  "clientsHeading": "Clients",
+  "clientsIntro": "We supply Mongolia's largest agricultural enterprises and feed manufacturers on a continuing basis.",
+  "clientGroups": [
+   {
+    "heading": "Beef",
+    "names": [
+     "MCS LLC's Met Agro",
+     "Xanadu Razorback LLC"
+    ]
+   },
+   {
+    "heading": "Dairy",
+    "names": [
+     "Suu JSC",
+     "APU Dairy LLC",
+     "Haruma Fuji",
+     "Nomad Agro"
+    ]
+   },
+   {
+    "heading": "Crop farming",
+    "names": [
+     "Mongol Gazar Shim LLC",
+     "Shimt Agro LLC"
+    ]
+   },
+   {
+    "heading": "Feed manufacturers",
+    "names": [
+     "Agro Feed",
+     "Bayalag Feed",
+     "Mimo"
+    ]
+   }
+  ],
+  "partnershipsHeading": "Partnerships and environment",
+  "partnershipsParagraphs": [
+   "Premier Agro LLC is a Platinum-tier member of the Mongolian National Chamber of Commerce and Industry.",
+   "We work closely with the agricultural specialists in the Governor's Offices of all 21 provinces of Mongolia, supplying feed at reduced rates during severe winters and running training for herders.",
+   "In support of non-profit conservation work, we have donated feed to the Gobi bear conservation project and to the Bugat wildlife breeding centre. We also supply UN and KOICA grain and feed projects for herders at discounted rates."
+  ],
+  "ctaTitle": "Want to work with us?",
+  "ctaBody": "Get in touch to discuss supply, distribution or sourcing partnerships.",
+  "ctaBtn": "Contact us"
+ },
+ "products": {
+  "eyebrow": "What we supply",
+  "title": "Feed and seed product catalogue",
+  "intro": "Certified feed and seed products adapted to Mongolian livestock and cropping conditions.",
+  "allLabel": "All",
+  "backToProducts": "Back to products",
+  "requestQuote": "Request a quote"
+ },
+ "contact": {
+  "eyebrow": "Get in touch",
+  "title": "Let's work together",
+  "intro": "Whether you're sourcing certified feed and seed or exploring a distribution partnership — we'd like to hear from you.",
+  "formTitle": "Send us a message",
+  "formNote": "We usually reply within one business day.",
+  "quotePrefill": "Product of interest: {product}",
+  "fields": {
+   "name": "Full name",
+   "email": "Email",
+   "phone": "Phone",
+   "message": "Message",
+   "submit": "Send message"
+  }
+ },
+ "fodder": {
+  "hero": {
+   "kicker": "THE LET'S GROW FODDER MOVEMENT",
+   "title": "A guide to growing green fodder on winter-camp ground",
+   "highlight": "No machinery needed. Sow with a spade, harvest with a scythe."
+  },
+  "stat": {
+   "figure": "10,000+",
+   "label": "herders trained",
+   "supporting": "Training is delivered directly at herders' camps, or as open field days — a single day draws over 300 herders.",
+   "items": [
+    {
+     "value": "3",
+     "label": "provinces"
+    },
+    {
+     "value": "5+",
+     "label": "ha"
+    },
+    {
+     "value": "100%",
+     "label": "self-funded"
+    }
+   ]
+  },
+  "section1": {
+   "heading": "About the movement",
+   "paragraphs": [
+    "On our own initiative and with our own funding, we run the \"Let's Grow Fodder\" movement, teaching herders in Arkhangai, Töv and Dundgovi provinces to grow their own feed. We visit each household's winter camp to train in practice, and supply certified seed of the highest quality.",
+    "In the first years, herders began by planting in the manure ground of their winter shelters. Today they are buying small-scale machinery and independently cropping more than five hectares."
+   ],
+   "quote": "1 sack of seed = 1 porter-load of green fodder"
+  },
+  "section2": {
+   "heading": "Fodder crops",
+   "intro": "Oats, barley, peas and maize can all be grown for green fodder, either on their own or as a mix.",
+   "crops": [
+    {
+     "name": "Oats",
+     "image": "/images/fodder/crop-oats.jpg",
+     "body": "The annual best suited to green fodder. Vigorous and fast-growing, with broad flag leaves that give a heavy yield. We recommend the Sayan and Rovestnik varieties, adapted to Mongolia's climate and soil structure."
+    },
+    {
+     "name": "Barley",
+     "image": "/images/fodder/crop-barley.jpg",
+     "body": "An annual cereal. Highly digestible and nutritious, with little husk, strong vigour, good drought tolerance, and the useful property of suppressing weeds. Suitable for both small and large livestock, alone or mixed with oats and peas."
+    },
+    {
+     "name": "Peas",
+     "image": "/images/fodder/crop-peas.jpg",
+     "body": "An annual legume. Rich in protein and highly digestible, and it fixes nitrogen in the soil, acting as a fertiliser. Grown in a mix with oats and barley, it improves the quality of the green fodder."
+    },
+    {
+     "name": "Maize",
+     "image": "/images/fodder/crop-maize.jpg",
+     "body": "An annual cereal. Digestible and nutritious, producing a high green mass. Made into good silage and added to dairy cow rations, it raises milk yield, and quality silage stores well for long periods."
+    }
+   ]
+  },
+  "section3": {
+   "heading": "Growing green fodder on winter-camp ground — what to watch for",
+   "items": [
+    {
+     "title": "Choosing seed",
+     "body": "Choose certified seed with strong germination and vigour, high purity, and a test certificate from an accredited laboratory."
+    },
+    {
+     "title": "Protecting the plot from livestock",
+     "body": "When planting on winter-camp ground, the plot must be fenced to keep livestock off it."
+    },
+    {
+     "title": "Sowing and harvest timing",
+     "body": "Green fodder can be sown from early June through the end of July, and is ready to harvest in 45–60 days."
+    },
+    {
+     "title": "Sowing method",
+     "body": "Level the loose manure ground of the winter shelter and broadcast the seed evenly, then cover it with 3–5 cm of manure."
+    },
+    {
+     "title": "Watering",
+     "body": "No watering is required when growing green fodder on winter-camp ground."
+    }
+   ]
+  },
+  "section4": {
+   "heading": "The planting sequence",
+   "steps": [
+    {
+     "body": "Fencing the plot to keep livestock out is the most important step. Even when planting on camp ground, add a fence and make sure no animals get in."
+    },
+    {
+     "body": "Clear the dry dung and crust from the ground, setting a portion aside in the corner of the fence to cover the seed later. Level the manure surface of the plot."
+    },
+    {
+     "body": "Calculate roughly one 40 kg sack of seed per 45 m × 45 m plot. Sowing more or less than this reduces the yield. (About 18 g of seed per square metre.)"
+    },
+    {
+     "body": "Cover the broadcast seed with about 3–5 cm of manure."
+    }
+   ]
+  },
+  "videos": {
+   "heading": "Video guides",
+   "lead": "We share the knowledge of our on-staff agronomists, livestock specialists and researchers openly, as video.",
+   "channelCta": "Watch all videos on YouTube"
+  },
+  "section5": {
+   "heading": "Gallery"
+  },
+  "section6": {
+   "heading": "Contact"
+  },
+  "package": {
+   "heading": "A complete solution for growing green fodder",
+   "lead": "Every purchase comes with four things included.",
+   "items": [
+    {
+     "title": "A planting plan",
+     "body": "A ready-made plan covering plot size, seeding rate and timing."
+    },
+    {
+     "title": "The printed guide",
+     "body": "The full guide to growing green fodder on winter-camp ground."
+    },
+    {
+     "title": "Professional agronomist advice",
+     "body": "From our on-staff agronomists throughout the growing season."
+    },
+    {
+     "title": "A laboratory test certificate",
+     "body": "Every sack comes with a certificate from an accredited laboratory."
+    }
+   ]
+  }
+ },
+ "cop17": {
+  "participationHeading": "Premier Agro at COP17",
+  "participationLead": "Premier Agro took part in COP17 in Ulaanbaatar.",
+  "videosPlaceholder": "Video coming soon",
+  "eyebrow": "COP17",
+  "title": "UNCCD COP17 in Mongolia",
+  "intro": "From 17 to 28 August 2026, Ulaanbaatar hosted the 17th session of the Conference of the Parties to the UN Convention to Combat Desertification (UNCCD).",
+  "factsHeading": "At a glance",
+  "facts": [
+   {
+    "k": "Dates",
+    "v": "17–28 August 2026"
+   },
+   {
+    "k": "Venue",
+    "v": "Ulaanbaatar, Mongolia"
+   },
+   {
+    "k": "Theme",
+    "v": "“Restoring Land. Restoring Hope.”"
+   },
+   {
+    "k": "Parties",
+    "v": "197 Parties to the Convention"
+   }
+  ],
+  "rangelandsHeading": "Rangelands in focus",
+  "rangelandsParagraphs": [
+   "COP17 coincided with the UN International Year of Rangelands and Pastoralists (IYRP 2026), which put rangelands at the centre of the agenda.",
+   "Rangelands cover more than half of the world's land surface, support around 500 million people, and provide roughly one sixth of global nutrition.",
+   "Parties negotiated on sustainable rangeland management, drought resilience, restoring degraded land, and strengthening the participation of herders and rangeland users, adopting resolutions and decisions on the future implementation of the Convention."
+  ],
+  "sectorHeading": "Why it matters for our sector",
+  "sectorParagraphs": [
+   "Mongolia's livestock and cropping sectors sit at the centre of these questions. Certified seed, quality feed and sound agronomic practice are part of how pressure on rangeland is relieved and how feed supply is stabilised through hard seasons.",
+   "Premier Agro contributes to this through feed and seed supply, and through training herders to grow their own fodder."
+  ]
+ }
+}

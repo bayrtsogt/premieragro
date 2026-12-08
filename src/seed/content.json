@@ -1,0 +1,2120 @@
+{
+ "mn": {
+  "settings": {
+   "brandSub": "ХӨДӨӨ АЖ АХУЙН БҮТЭЭГДЭХҮҮН\nТЭЖЭЭЛ, ҮРИЙН НИЙЛҮҮЛЭЛТ",
+   "logo": "/images/logo-full.png",
+   "logoAlt": "Пример агро",
+   "metaTitle": "Пример Агро ХХК — Тэжээл, үрийн нийлүүлэлт",
+   "metaDescription": "Монголын мал аж ахуй, газар тариалангийн салбарт зориулсан баталгаат тэжээл, үрийн бүтээгдэхүүний албан ёсны нийлүүлэгч.",
+   "membershipLabel": "ГИШҮҮНЧЛЭЛ",
+   "membershipText": "Монголын Үндэсний Худалдаа Аж Үйлдвэрийн Танхимын Platinum гишүүн",
+   "copyright": "© 2026 Пример агро ХХК · Premier Agro LLC"
+  },
+  "nav": [
+   {
+    "label": "Үйл ажиллагаа",
+    "href": "#services"
+   },
+   {
+    "label": "Бүтээгдэхүүн",
+    "href": "/products"
+   },
+   {
+    "label": "Тэжээл тарьяа",
+    "href": "/fodder"
+   },
+   {
+    "label": "COP17",
+    "href": "/cop17"
+   },
+   {
+    "label": "Бидний тухай",
+    "href": "/about"
+   },
+   {
+    "label": "Холбоо барих",
+    "href": "/contact"
+   }
+  ],
+  "footerNav": [
+   {
+    "label": "Үйл ажиллагаа",
+    "href": "#services"
+   },
+   {
+    "label": "Бидний тухай",
+    "href": "/about"
+   },
+   {
+    "label": "Холбоо барих",
+    "href": "/contact"
+   }
+  ],
+  "contactInfo": {
+   "heading": "Хамтран ажиллах уу?",
+   "lede": "Тэжээл, үрийн эх үүсвэр хайх, дистрибьюторын түншлэл судлах — ямар ч зорилготой байсан бидэнтэй холбогдоорой.",
+   "emailButton": "И-мэйл илгээх",
+   "addressLabel": "Хаяг",
+   "address": "Улаанбаатар хот, Чингэлтэй дүүрэг, 5-р хороо, Их тойруу, Премиум палас",
+   "phoneLabel": "Утас",
+   "phone": "7575-1525",
+   "emailLabel": "И-мэйл",
+   "email": "info@premieragro.mn"
+  },
+  "home": {
+   "heroKicker": "ХӨДӨӨ АЖ АХУЙН БҮТЭЭГДЭХҮҮН",
+   "heroTitle": "Тэжээл, үрийн нийлүүлэлт",
+   "heroSub": "Баталгаат тэжээл, үрийг Монголын мал аж ахуй, газар тариалангийн салбарт 10 гаруй жил нийлүүлж байна.",
+   "heroCta": "Хамтран ажиллах",
+   "heroStats": [
+    {
+     "value": 10,
+     "suffix": "+",
+     "label": "Жилийн туршлага"
+    },
+    {
+     "value": 5,
+     "suffix": "",
+     "label": "Үйл ажиллагааны чиглэл"
+    },
+    {
+     "value": 3,
+     "suffix": "",
+     "label": "Улсын зах зээл"
+    },
+    {
+     "value": 10000,
+     "suffix": "+",
+     "label": "малчин"
+    }
+   ],
+   "clientsCaption": "Монголын тэргүүлэх аж ахуйн нэгжүүд бидэнтэй хамтран ажилладаг",
+   "statementLines": [
+    {
+     "text": "Баталгаат үр"
+    },
+    {
+     "text": "Чанартай тэжээл"
+    },
+    {
+     "text": "Мэргэжлийн зөвлөгөө"
+    }
+   ],
+   "statementLede": "Тариалалтын төлөвлөгөө, гарын авлага, агрономын зөвлөгөө, лабораторийн шинжилгээ — бидний үйлчилгээ бүтээгдэхүүнтэй хамт явдаг.",
+   "statementCards": [
+    {
+     "category": "КАТАЛОГ",
+     "heading": "Бүтээгдэхүүн",
+     "desc": "Таван үндсэн бүтээгдэхүүний ангилал.",
+     "href": "/products",
+     "image": "/images/product-khuleg.png"
+    },
+    {
+     "category": "ҮЙЛ АЖИЛЛАГАА",
+     "heading": "Тэжээл тарьяа",
+     "desc": "Архангай, Төв, Дундговь аймгийн малчдад тэжээл тариалж сургах хөдөлгөөн.",
+     "href": "/fodder",
+     "image": "/images/panel-machinery.jpg"
+    },
+    {
+     "category": "ДЭМЖЛЭГ",
+     "heading": "Зөвлөхүүд",
+     "desc": "Хөдөө аж ахуйн ухааны доктор, мал зүйч нараас бүрдсэн орон тооны зөвлөхүүд.",
+     "href": "/about#advisors",
+     "image": "/images/chip-herd.png"
+    }
+   ],
+   "servicesHeading": "Бидний үйл ажиллагаа",
+   "servicesIntro": "Таримал ургамлын үрээс эхлээд хүнсний ногооны экспорт хүртэл — таван үндсэн чиглэлээр ажилладаг.",
+   "services": [
+    {
+     "heading": "Таримал ургамлын үрийн импорт худалдаа",
+     "body": "Олон улсын баталгаат үйлдвэрлэгчдээс баталгаат үрийг импортолж, талбайн нөхцөлд тохирсон сорт сонгоход зөвлөнө.",
+     "image": "/images/panel-grain.jpg"
+    },
+    {
+     "heading": "Малын тэжээлийн импорт худалдаа",
+     "body": "Олон улсын баталгаат үйлдвэрлэгчдийн холимог тэжээлийг Монголын эрс тэс уур амьсгал, мал сүргийн онцлогт тохируулан нийлүүлдэг.",
+     "image": "/images/panel-feed.jpg"
+    },
+    {
+     "heading": "Газар тариалан эрхлэх",
+     "body": "Өөрсдийн талбайд орчин үеийн технологи нэвтрүүлж, шинжлэх ухааны судалгаанд тулгуурлан ажиллаж, туршилтын үр дүнгээ харилцагчиддаа нээлттэй хүргэдэг.",
+     "image": "/images/panel-machinery.jpg"
+    },
+    {
+     "heading": "Хүнсний бүтээгдэхүүний импорт худалдаа",
+     "body": "Олон улсын баталгаат үйлдвэрлэгчдээс шим тэжээлээр баяжуулсан гурил, цэвэршүүлсэн элсэн чихэр импортолж хэрэглэгчдэд хүргэнэ.",
+     "image": "/images/panel-food.jpg"
+    },
+    {
+     "heading": "Хүнсний ногооны экспорт худалдаа",
+     "body": "Монголд тарьсан хүнсний ногоог гадаад зах зээлд гаргаж, тариаланчдын борлуулалтын боломжийг тэлнэ.",
+     "image": "/images/panel-vegetables.jpg"
+    }
+   ],
+   "teamHeading": "Бидний баг",
+   "teamIntro": "Найдвартай нийлүүлэлтийн ард нэгдсэн баг зогсдог.",
+   "director": {
+    "name": "Я. Батжаргал",
+    "role": "Ерөнхий захирал",
+    "bio": "Импорт-экспортын коридор болон компанийн үйл ажиллагааг ерөнхийд нь удирддаг.",
+    "photo": "/images/director-batjargal.jpg"
+   },
+   "teamHighlight": "Найдвартай нийлүүлэлтийн ард нэгдсэн баг зогсдог.",
+   "consultantsHeading": "Орон тооны зөвлөхүүд",
+   "consultants": [
+    {
+     "name": "Т.Хишигбуян",
+     "title": "ХААИС-ын багш, бэлчээр судлаач, агрономич, хөдөө аж ахуйн ухааны доктор"
+    },
+    {
+     "name": "А.Эрдэнэчимэг",
+     "title": "ХААИС-ын багш, тэжээл-бэлчээр судлаач, хөдөө аж ахуйн ухааны доктор"
+    },
+    {
+     "name": "Н.Сүхбаатар",
+     "title": "ХААИС-ын багш, хөдөө аж ахуйн ухааны доктор"
+    },
+    {
+     "name": "Д.Наранцэцэг",
+     "title": "Тэргүүлэх мал зүйч"
+    }
+   ]
+  },
+  "clients": [
+   {
+    "name": "Мет агро",
+    "logoLight": "/images/clients/light/metagro.png",
+    "logoColour": "/images/clients/colour/metagro.png"
+   },
+   {
+    "name": "Сүү ХК",
+    "logoLight": "/images/clients/light/suu.png",
+    "logoColour": "/images/clients/colour/suu.png"
+   },
+   {
+    "name": "АПУ дэйри",
+    "logoLight": "/images/clients/light/apu-dairy.png",
+    "logoColour": "/images/clients/colour/apu-dairy.png"
+   },
+   {
+    "name": "Xanadu Razorback",
+    "logoLight": "/images/clients/light/xanadu-razorback.png",
+    "logoColour": "/images/clients/colour/xanadu-razorback.png"
+   },
+   {
+    "name": "Харума фужи",
+    "logoLight": "/images/clients/light/kharuma-fuji.png",
+    "logoColour": "/images/clients/colour/kharuma-fuji.png"
+   },
+   {
+    "name": "Нүүдэлчин агро",
+    "logoLight": "/images/clients/light/nuudelchin-agro.png",
+    "logoColour": "/images/clients/colour/nuudelchin-agro.png"
+   },
+   {
+    "name": "Шимт агро",
+    "logoLight": "/images/clients/light/shimt-agro.png",
+    "logoColour": "/images/clients/colour/shimt-agro.png"
+   },
+   {
+    "name": "Мимо",
+    "logoLight": "/images/clients/light/mimo.png",
+    "logoColour": "/images/clients/colour/mimo.png"
+   }
+  ],
+  "productsPage": {
+   "hero": {
+    "eyebrow": "Бидний нийлүүлдэг",
+    "title": "Тэжээл, үрийн бүтээгдэхүүний каталог",
+    "lede": "Монголын мал аж ахуй, газар тариалангийн нөхцөлд тохируулсан баталгаат тэжээл, үрийн бүтээгдэхүүн."
+   },
+   "packageHeading": "Ногоон тэжээл тариалах цогц шийдэл",
+   "packageLead": "Бид худалдан авалт бүрт дараах дөрвөн зүйлийг үнэ төлбөргүй дагалдуулна.",
+   "packageItems": [
+    {
+     "title": "Ногоон тэжээл тариалах төсөл",
+     "body": "Талбайн хэмжээ, үрийн норм, хугацааг тооцсон бэлэн төсөл."
+    },
+    {
+     "title": "Гарын авлага",
+     "body": "Бууцны хөлд ногоон тэжээл тариалах бүрэн гарын авлага."
+    },
+    {
+     "title": "Мэргэжлийн агрономын зөвлөгөө",
+     "body": "Орон тооны агрономичдоос тариалалтын турш зөвлөгөө авах боломжтой."
+    },
+    {
+     "title": "Шинжилгээний дүгнэлт",
+     "body": "Шуудай бүрт эрх бүхий лабораторийн шинжилгээний дүгнэлт дагалдана."
+    }
+   ],
+   "packageCta": "Тэжээл тарьяа",
+   "packageCtaHref": "/fodder",
+   "chips": [
+    "Бүгд",
+    "Тэжээл",
+    "Үр"
+   ]
+  },
+  "products": [
+   {
+    "slug": "khuleg",
+    "badge": "ХҮЛЭГ",
+    "title": "Тэжээлийн овьёос (хурдны адуунд)",
+    "image": "/images/product-khuleg.png",
+    "description": "Хурдны адууны тэжээлд зориулсан цэвэршүүлсэн бүтэн овьёос. Эрчим хүчээр баялаг, хоол боловсруулахад зөөлөн.",
+    "category": "feed"
+   },
+   {
+    "slug": "nakhia",
+    "badge": "НАХИА",
+    "title": "Үрийн овьёос (ногоон тэжээлийн үрийн зориулалттай)",
+    "image": "/images/product-nakhia.png",
+    "description": "Ногоон тэжээл тариалахад зориулсан баталгаат үрийн овьёос. Соёололтын өндөр чадвартай.",
+    "category": "seed"
+   },
+   {
+    "slug": "undraa",
+    "badge": "УНДРАА",
+    "title": "Сүүний үхрийн саамшуулагч хүчит хорголжин тэжээл",
+    "image": "/images/product-undraa.png",
+    "description": "Сүүний үхрийн саам нэмэгдүүлэхэд зориулсан хүчит хорголжин тэжээл. Уураг, эрдэс бодисоор баяжуулсан.",
+    "category": "feed"
+   },
+   {
+    "slug": "turuu",
+    "badge": "ТҮРҮҮ",
+    "title": "Хурдны морины бүрэн найрлагат хүчит хорголжин тэжээл",
+    "image": "/images/product-turuu.png",
+    "description": "Хурдны морины бэлтгэл, уралдааны ачааллыг даахад зориулсан бүрэн найрлагат тэжээл.",
+    "category": "feed"
+   },
+   {
+    "slug": "tavan-khoshuu",
+    "badge": "ТАВАН ХОШУУ",
+    "title": "Таван хошуу малд зориулсан универсаль хорголжин тэжээл",
+    "image": "/images/product-tavan-khoshuu.png",
+    "description": "Өвөлжилт, хаваржилтын хүнд үед тэжээллэг чанарыг тогтвортой хангана.",
+    "category": "feed"
+   }
+  ],
+  "productUi": {
+   "back": "← Бүтээгдэхүүн рүү буцах",
+   "quote": "Санал авах"
+  },
+  "fodder": {
+   "hero": {
+    "eyebrow": "ТЭЖЭЭЛ ТАРЬЯА ХӨДӨЛГӨӨН",
+    "title": "Бууцны хөлд ногоон тэжээл тариалах гарын авлага",
+    "lede": "Техник шаардлагагүй. Хүрзээр тариад хадуураар хураана."
+   },
+   "statFigure": "10,000+",
+   "statLabel": "малчинд сургалт хүргэсэн",
+   "statSupporting": "Сургалтыг малчны хотонд шууд очиж, эсвэл өдөрлөг хэлбэрээр зохион байгуулдаг. Нэг өдөрлөгт 300 гаруй малчин цуглардаг.",
+   "statRow": [
+    {
+     "value": "3",
+     "label": "аймаг"
+    },
+    {
+     "value": "5+",
+     "label": "га"
+    },
+    {
+     "value": "100%",
+     "label": "бие даасан санхүүжилт"
+    }
+   ],
+   "aboutHeading": "Хөдөлгөөний тухай",
+   "aboutParagraphs": [
+    {
+     "text": "Бид өөрсдийн санаачилгаар, бие даасан санхүүжилтээр Архангай, Төв, Дундговь аймгийн малчдад тэжээл тариалж сургах \"Тэжээл тарьяа\" хөдөлгөөнийг өрнүүлж байна. Малчин айл бүрийн хотонд очиж практик сургалт хийж, хамгийн чанартай баталгаат үрээр хангадаг."
+    },
+    {
+     "text": "Эхний жилүүдэд малчид маань өвөлжөөний бууцанд тарьж эхэлж байсан бол өнөөдөр бага оврын техник тоног төхөөрөмж худалдан авч, 5 га-аас дээш талбайд бие даан тариалалт хийж байна."
+    }
+   ],
+   "quote": "1 шуудай үр = 1 портер ногоон тэжээл",
+   "cropsHeading": "Тэжээлийн таримлууд",
+   "cropsIntro": "Ногоон тэжээлд овьёос, арвай, вандуй болон эрдэнэшиш зэрэг тэжээлийн таримлыг дангаар болон хольж тариалахад тохиромжтой байдаг.",
+   "crops": [
+    {
+     "name": "Овьёос",
+     "body": "Ногоон тэжээл тариалахад хамгийн тохиромжтой нэг наст ургамал. Ургах эрчим сайтай, хурдан ургадаг бөгөөд туг навч өргөнтэй учир арвин ургац авах боломжтой. Монгол орны уур амьсгал, хөрсний бүтцэд тохирч нутагшсан Саян, Ровестник зэрэг сортын үрийг зөвлөдөг.",
+     "image": "/images/fodder/crop-oats.jpg"
+    },
+    {
+     "name": "Арвай",
+     "body": "Нэг наст үет ургамал. Шингэц, шимт чанар сайтай, хальс бага, ургах эрчим сайн, ганд тэсвэртэй бөгөөд хог ургамлыг дарангуйлдаг. Бог, бод малын тэжээлд дангаар болон овьёос, вандуйтай хольц байдлаар тариалахад тохиромжтой.",
+     "image": "/images/fodder/crop-barley.jpg"
+    },
+    {
+     "name": "Вандуй",
+     "body": "Нэг наст буурцагт ургамал. Уургаар баялаг, шингэц шимт чанар сайтай бөгөөд хөрсөнд азот хуримтлуулж бордоо болж өгдөг чухал ач холбогдолтой. Овьёос, арвайтай холимог тариалахад ногоон тэжээлийн чанар сайжирдаг.",
+     "image": "/images/fodder/crop-peas.jpg"
+    },
+    {
+     "name": "Эрдэнэ шиш",
+     "body": "Нэг наст үет ургамал. Шингэц, шимт чанар сайтай, ногоон масс сайн өгдөг учир сайн чанарын дарш бэлтгэж саалийн үнээний тэжээлийн жорд оруулснаар сүүний гарцыг нэмэгдүүлдэг. Сайн чанарын даршийг удаан хадгалах боломжтой.",
+     "image": "/images/fodder/crop-maize.jpg"
+    }
+   ],
+   "watchHeading": "Бууцны хөлд ногоон тэжээл тариалахад юу анхаарах вэ?",
+   "watchItems": [
+    {
+     "title": "Үрийн сонголт",
+     "body": "Соёолол болон ургах эрчим сайтай, цэвэршилт өндөртэй, эрх бүхий лабораторийн шинжилгээний дүгнэлттэй \"баталгаат\" үр сонгох нь зүйтэй."
+    },
+    {
+     "title": "Талбайг малын хөлөөс хамгаалах",
+     "body": "Тэжээлийг бууцны хөлд буюу өвөлжөөндөө тариалахад малын хөлөөс хамгаалах буюу хашаажуулах шаардлагатай."
+    },
+    {
+     "title": "Тариалалт, хураах хугацаа",
+     "body": "Ногоон тэжээлийг 6 сарын эхнээс 7 сарыг дуустал тариалах боломжтой бөгөөд 45–60 хоногт болц гүйцэж хураадаг."
+    },
+    {
+     "title": "Тарих арга",
+     "body": "Өвөлжөөний хөл сул бууцыг тэгшлээд сонгосон үрийг жигд тарааж цацна. Жигд тараасан үрийн дээрээс 3–5 см зузаан бууцаар хучна."
+    },
+    {
+     "title": "Усалгаа",
+     "body": "Ногоон тэжээлийг бууцны хөлд тариалахад усалгаа хийх шаардлагагүй."
+    }
+   ],
+   "stepsHeading": "Тариалах дараалал",
+   "steps": [
+    {
+     "body": "Ногоон тэжээл тариалахдаа хашаа татаж малын хөлөөс хамгаалах нь хамгийн чухал. Хэдийгээр бууцны хөлд тариалж байгаа боловч нэмэлтээр хашаажуулж мал оруулахгүй байхыг анхаарна уу.",
+     "image": "/images/fodder/step-1.jpg"
+    },
+    {
+     "body": "Бууцанд байгаа аргал хөрзөнг цэвэрлэж, тодорхой хэсгийг үрээ дарж хучихаар тооцож хашааны буланд овоолно. Тариалах талбайн бууцыг тэгш гадаргуутай болгож бэлдэнэ.",
+     "image": "/images/fodder/step-2.jpg"
+    },
+    {
+     "body": "Тариалах үрийн хэмжээг тооцохдоо ойролцоогоор 45м x 45м талбайд 1 шуудай буюу 40 кг орохоор тооцно. Үрийн хэмжээг ихдүүлэх буюу багадуулах нь авах ургацын хэмжээнд сөргөөр нөлөөлнө. (1 м² талбайд 18 гр үр орохоор тооцно.)",
+     "image": "/images/fodder/step-3.jpg"
+    },
+    {
+     "body": "Цацсан үрнийхээ дээрээс 3–5 см орчим зузаантай бууцаар хучна.",
+     "image": "/images/fodder/step-4.jpg"
+    }
+   ],
+   "videosHeading": "Видео зөвлөгөө",
+   "videosIntro": "Орон тооны агрономич, мал зүйч, судлаачдынхаа мэдлэгийг видео хэлбэрээр нээлттэй хүргэдэг.",
+   "videos": [
+    {
+     "title": "Зөвлөмж №1 — Ногоон тэжээл хэрхэн тариалах вэ?",
+     "youtubeId": "Kdwq7YLwTXs"
+    }
+   ],
+   "channelLabel": "YouTube сувгаас бүх видеог үзэх",
+   "channelUrl": "https://www.youtube.com/@primeragrollc7413",
+   "contactHeading": "Холбоо барих",
+   "facebookLinkLabel": "Пример Агро ХХК",
+   "messengerLinkLabel": "Мессенжерээр бичих"
+  },
+  "cop17": {
+   "hero": {
+    "eyebrow": "COP17",
+    "title": "НҮБ-ын Цөлжилттэй тэмцэх конвенцийн COP17",
+    "lede": "2026 оны 8 дугаар сарын 17-28-ны өдрүүдэд Улаанбаатар хотод НҮБ-ын Цөлжилттэй тэмцэх конвенцийн (UNCCD) Талуудын бага хурлын 17 дугаар чуулган болж өнгөрлөө."
+   },
+   "factsHeading": "Товч мэдээлэл",
+   "facts": [
+    {
+     "label": "Огноо",
+     "value": "2026 оны 8 дугаар сарын 17-28"
+    },
+    {
+     "label": "Байршил",
+     "value": "Улаанбаатар, Монгол Улс"
+    },
+    {
+     "label": "Уриа",
+     "value": "“Restoring Land. Restoring Hope.” — Газрыг сэргээе, итгэл найдварыг сэргээе."
+    },
+    {
+     "label": "Оролцогч талууд",
+     "value": "Конвенцийн гишүүн 197 улс"
+    }
+   ],
+   "proseA": {
+    "heading": "Бэлчээр хэлэлцүүлгийн төвд",
+    "paragraphs": [
+     {
+      "text": "COP17 нь НҮБ-аас зарласан Бэлчээр, мал аж ахуй эрхлэгчдийн олон улсын жил (IYRP 2026)-тэй давхцаж, бэлчээрийн асуудал чуулганы хэлэлцүүлгийн гол сэдэв болсон."
+     },
+     {
+      "text": "Дэлхийн бэлчээр нь хуурай газрын талаас илүү хувийг эзэлж, ойролцоогоор 500 сая хүний амьжиргааг тэтгэдэг бөгөөд дэлхийн хүнсний зургаваас нэгийг хангадаг."
+     },
+     {
+      "text": "Чуулганаар бэлчээрийн тогтвортой менежмент, ганд тэсвэртэй байдал, доройтсон газрыг нөхөн сэргээх, малчид болон бэлчээр ашиглагчдын оролцоог нэмэгдүүлэх асуудлаар хэлэлцэж, шийдвэр, тогтоол баталсан."
+     }
+    ]
+   },
+   "videosHeading": "Пример Агро COP17-д",
+   "videosIntro": "Пример Агро ХХК Улаанбаатарт болсон COP17-д оролцлоо.",
+   "videos": [
+    {
+     "facebookUrl": "https%3A%2F%2Fwww.facebook.com%2Freel%2F1396176692478135"
+    },
+    {
+     "facebookUrl": ""
+    },
+    {
+     "facebookUrl": ""
+    }
+   ],
+   "comingSoon": "Бичлэг удахгүй",
+   "proseB": {
+    "heading": "Манай салбарт хэрхэн хамаатай вэ",
+    "paragraphs": [
+     {
+      "text": "Монголын мал аж ахуй, газар тариалангийн салбар эдгээр асуудлын гол цэгт байна. Баталгаат үр, чанартай тэжээл, агрономын зөв дадал нь бэлчээрийн ачааллыг бууруулах, малын тэжээлийн хангамжийг тогтворжуулах нэг арга зам юм."
+     },
+     {
+      "text": "Пример Агро нь энэхүү чиглэлд тэжээл, үрийн нийлүүлэлт, малчдад зориулсан тэжээл тариалах сургалтаар хувь нэмрээ оруулж байна."
+     }
+    ]
+   }
+  },
+  "about": {
+   "hero": {
+    "eyebrow": "Бидний тухай",
+    "title": "Тоо хэмжээ биш, баталгаа",
+    "lede": "Бид Монголд 10 гаруй жилийн турш үр тариа, малын тэжээл импортолж, нийлүүлэлтийн баталгааг тэргүүн зорилгоо болгосоор ирсэн."
+   },
+   "introHeading": "Баталгаат нийлүүлэлт, мэргэжлийн зөвлөгөө",
+   "stats": [
+    {
+     "value": "10+",
+     "label": "Жилийн туршлага"
+    },
+    {
+     "value": "5",
+     "label": "Үйл ажиллагааны чиглэл"
+    },
+    {
+     "value": "3",
+     "label": "Улсын зах зээл"
+    }
+   ],
+   "introBody": "Бид олон улсын баталгаат үйлдвэрлэгчидтэй хамтран ажиллаж, Монголын мал аж ахуй, газар тариалангийн нөхцөлд тохируулсан тэжээл, үрийн бүтээгдэхүүнийг 10 гаруй жил нийлүүлж байна.",
+   "directorMessage": [
+    {
+     "text": "Сайн байна уу, эрхэм харилцагч, хамтран ажиллагчид аа."
+    },
+    {
+     "text": "Бид Монгол Улсынхаа үр тариа, малын тэжээлийн салбарт 10 гаруй жилийн турш тогтвортой үйл ажиллагаа явуулж, зах зээлдээ найдвартай нийлүүлэгч байсаар ирлээ."
+    },
+    {
+     "text": "Бидний хувьд амжилтыг зөвхөн тоо хэмжээгээр хэмждэггүй. Хамгийн чухал нь чанар, баталгаа, тогтвортой байдал юм."
+    },
+    {
+     "text": "Бид тэжээлийн зориулалттай бүх төрлийн таримлын баталгаат үрийг холбогдох стандарт, чанарын шаардлагад нийцүүлэн нийлүүлж, малын тэжээлийн бүтээгдэхүүнийг Монгол орны цаг уур, малын онцлог, малчдын хэрэгцээнд нийцүүлэн зах зээлд хүргэхийг зорьдог."
+    },
+    {
+     "text": "Үүний зэрэгцээ бид зөвхөн бүтээгдэхүүн нийлүүлэгч байхаас илүүтэй, салбарынхаа тогтвортой хөгжилд хувь нэмрээ оруулахыг зорьдог. Монгол орны цөлжилт, бэлчээрийн доройтлын эсрэг өөрсдийн хэмжээнд бодит хувь нэмэр оруулах зорилгоор \"Тэжээл тарья\" хөдөлгөөнийг санаачлан хэрэгжүүлж, Архангай, Төв, Дундговь аймгийн малчдад тэжээл тариалах практик сургалт зохион байгуулсан."
+    },
+    {
+     "text": "Бид малчин бүр өөрийн тэжээлийг бэлтгэж чаддаг болох нь бэлчээрийн ачааллыг бууруулж, мал аж ахуйн тогтвортой байдлыг хангах чухал алхам гэж үздэг."
+    },
+    {
+     "text": "Цаашид ч бид чанар, баталгаа, хариуцлагаа эрхэмлэн, Монголын мал аж ахуйн салбарын хөгжилд бодит хувь нэмэр оруулахын төлөө ажиллах болно."
+    },
+    {
+     "text": "Бидэнд итгэж, хамтран ажилладаг та бүхэндээ баярлалаа."
+    },
+    {
+     "text": "Хүндэтгэсэн,"
+    }
+   ],
+   "directorName": "Я. Батжаргал",
+   "directorRole": "Ерөнхий захирал",
+   "advisorsHeading": "Орон тооны зөвлөхүүд",
+   "advisors": [
+    {
+     "name": "Т. Хишигбуян",
+     "credentials": [
+      {
+       "text": "Хөдөө аж ахуйн ухааны доктор"
+      },
+      {
+       "text": "ХААИС-ын багш"
+      },
+      {
+       "text": "Бэлчээр судлаач, агрономич"
+      }
+     ]
+    },
+    {
+     "name": "А. Эрдэнэчимэг",
+     "credentials": [
+      {
+       "text": "Хөдөө аж ахуйн ухааны доктор"
+      },
+      {
+       "text": "ХААИС-ын багш"
+      },
+      {
+       "text": "Тэжээл-бэлчээр судлаач"
+      }
+     ]
+    },
+    {
+     "name": "Н. Сүхбаатар",
+     "credentials": [
+      {
+       "text": "Хөдөө аж ахуйн ухааны доктор"
+      },
+      {
+       "text": "ХААИС-ын багш"
+      }
+     ]
+    },
+    {
+     "name": "Д. Наранцэцэг",
+     "credentials": [
+      {
+       "text": "Тэргүүлэх мал зүйч"
+      }
+     ]
+    }
+   ],
+   "fodderHeading": "“Тэжээл тарьяа”",
+   "fodderParagraphs": [
+    {
+     "text": "Бид өөрсдийн санаачилгаар, бие даасан санхүүжилтээр Архангай, Төв, Дундговь аймгийн малчдад тэжээл тариалж сургах \"Тэжээл тарьяа\" хөдөлгөөнийг өрнүүлж байна. Малчин айл бүрийн хотонд очиж практик сургалт хийж, хамгийн чанартай баталгаат үрээр хангадаг."
+    },
+    {
+     "text": "Эхний жилүүдэд малчид маань өвөлжөөний бууцанд тарьж эхэлж байсан бол өнөөдөр бага оврын техник тоног төхөөрөмж худалдан авч, 5 га-аас дээш талбайд бие даан тариалалт хийж байна. Энэ бол бидний ажлын бодит үр дүн юм."
+    }
+   ],
+   "fodderImage": "/images/panel-vegetables.jpg",
+   "fodderStats": [
+    {
+     "value": "3",
+     "label": "аймаг"
+    },
+    {
+     "value": "5+",
+     "label": "га"
+    },
+    {
+     "value": "100%",
+     "label": "бие даасан санхүүжилт"
+    }
+   ],
+   "clientsHeading": "Харилцагчид",
+   "clientsIntro": "Монголын томоохон аж ахуйн нэгжүүд болон тэжээл үйлдвэрлэгчидтэй тогтвортой хамтран ажилладаг.",
+   "clientGroups": [
+    {
+     "title": "Махны аж ахуй",
+     "items": [
+      {
+       "text": "MCS ХХК-ийн Мет агро"
+      },
+      {
+       "text": "Xanadu Razorback ХХК"
+      }
+     ]
+    },
+    {
+     "title": "Сүүний аж ахуй",
+     "items": [
+      {
+       "text": "Сүү ХК"
+      },
+      {
+       "text": "АПУ дэйри ХХК"
+      },
+      {
+       "text": "Харума фужи"
+      },
+      {
+       "text": "Нүүдэлчин агро"
+      }
+     ]
+    },
+    {
+     "title": "Газар тариалан",
+     "items": [
+      {
+       "text": "Монгол газар шим ХХК"
+      },
+      {
+       "text": "Шимт агро ХХК"
+      }
+     ]
+    },
+    {
+     "title": "Тэжээл үйлдвэрлэгчид",
+     "items": [
+      {
+       "text": "Агро фийд"
+      },
+      {
+       "text": "Баялаг фийд"
+      },
+      {
+       "text": "Мимо"
+      }
+     ]
+    }
+   ],
+   "partnershipsHeading": "Хамтын ажиллагаа, байгаль орчин",
+   "partnerships": [
+    {
+     "text": "Пример Агро ХХК нь Монголын Үндэсний Худалдаа Аж Үйлдвэрийн Танхимын Platinum зэрэглэлийн гишүүн байгууллага юм."
+    },
+    {
+     "text": "Монгол Улсын 21 аймгийн Засаг даргын Тамгын газрын хөдөө аж ахуйн мэргэжилтнүүдтэй хамтран ажиллаж, өвөлжилт хүндэрсэн үед хөнгөлөлттэй тэжээл нийлүүлэх, малчдад сургалт зохион байгуулах чиглэлээр нягт ажилладаг."
+    },
+    {
+     "text": "Ашгийн бус байгаль орчны үйл ажиллагааг дэмжин Монголын говийн баавгай хамгаалах төсөл, Бугат зэрлэг амьтан үржүүлэх төвд тэжээл хандивласан. Мөн НҮБ болон БНСУ-ын КОЙКА байгууллагын малчдад зориулсан үр тариа, тэжээлийн төслүүдэд хөнгөлөлттэй үнээр нийлүүлэлт хийсээр ирсэн."
+    }
+   ],
+   "ctaHeading": "Бидэнтэй хамтран ажиллах уу?",
+   "ctaLede": "Нийлүүлэлт, дистрибьюторын түншлэл эсвэл эх үүсвэрийн талаар ярилцахыг хүсвэл бидэнтэй холбогдоорой.",
+   "ctaButton": "Холбоо барих"
+  },
+  "contact": {
+   "hero": {
+    "eyebrow": "Холбогдох",
+    "title": "Хамтран ажиллах уу?",
+    "lede": "Тэжээл, үрийн эх үүсвэр хайх, дистрибьюторын түншлэл судлах — ямар ч зорилготой байсан бидэнтэй холбогдоорой."
+   },
+   "infoHeading": "Хамтран ажиллах уу?",
+   "formHeading": "Бидэнд мессеж илгээх",
+   "formIntro": "Бид ихэвчлэн нэг ажлын өдрийн дотор хариу өгдөг.",
+   "labels": {
+    "name": "Овог нэр",
+    "email": "И-мэйл",
+    "phone": "Утасны дугаар",
+    "message": "Мессеж"
+   },
+   "submit": "Илгээх"
+  },
+  "langLabels": [
+   "МН",
+   "EN",
+   "中文"
+  ]
+ },
+ "en": {
+  "settings": {
+   "brandSub": "AGRICULTURAL PRODUCTS\nFEED AND SEED SUPPLY",
+   "logo": "/images/logo-full-en.png",
+   "logoAlt": "Premier Agro",
+   "metaTitle": "Premier Agro — Feed and seed supply",
+   "metaDescription": "Authorized supplier of certified animal feed and crop seed for Mongolia's livestock and cropping sectors.",
+   "membershipLabel": "MEMBERSHIP",
+   "membershipText": "Platinum member of the Mongolian National Chamber of Commerce and Industry",
+   "copyright": "© 2026 Пример агро ХХК · Premier Agro LLC"
+  },
+  "nav": [
+   {
+    "label": "Activities",
+    "href": "#services"
+   },
+   {
+    "label": "Products",
+    "href": "/products"
+   },
+   {
+    "label": "Let's Grow Fodder",
+    "href": "/fodder"
+   },
+   {
+    "label": "COP17",
+    "href": "/cop17"
+   },
+   {
+    "label": "About",
+    "href": "/about"
+   },
+   {
+    "label": "Contact",
+    "href": "/contact"
+   }
+  ],
+  "footerNav": [
+   {
+    "label": "Activities",
+    "href": "#services"
+   },
+   {
+    "label": "About",
+    "href": "/about"
+   },
+   {
+    "label": "Contact",
+    "href": "/contact"
+   }
+  ],
+  "contactInfo": {
+   "heading": "Let's work together",
+   "lede": "Whether you're sourcing certified feed and seed or exploring a distribution partnership — we'd like to hear from you.",
+   "emailButton": "Send an email",
+   "addressLabel": "Address",
+   "address": "Premium Palace, Ikh Toiruu, Khoroo 5, Chingeltei District, Ulaanbaatar, Mongolia",
+   "phoneLabel": "Phone",
+   "phone": "7575-1525",
+   "emailLabel": "Email",
+   "email": "info@premieragro.mn"
+  },
+  "home": {
+   "heroKicker": "AGRICULTURAL PRODUCTS",
+   "heroTitle": "Feed and seed supply",
+   "heroSub": "Supplying certified feed and seed to Mongolia's livestock and crop sectors for over 10 years.",
+   "heroCta": "Work with us",
+   "heroStats": [
+    {
+     "value": 10,
+     "suffix": "+",
+     "label": "Years in the market"
+    },
+    {
+     "value": 5,
+     "suffix": "",
+     "label": "Lines of business"
+    },
+    {
+     "value": 3,
+     "suffix": "",
+     "label": "Markets served"
+    },
+    {
+     "value": 10000,
+     "suffix": "+",
+     "label": "herders trained"
+    }
+   ],
+   "clientsCaption": "Working with Mongolia's leading agricultural enterprises",
+   "statementLines": [
+    {
+     "text": "Certified seed"
+    },
+    {
+     "text": "Quality feed"
+    },
+    {
+     "text": "Expert advice"
+    }
+   ],
+   "statementLede": "Planting plans, printed guides, agronomist advice and laboratory testing — our services come with the product.",
+   "statementCards": [
+    {
+     "category": "CATALOG",
+     "heading": "Products",
+     "desc": "Five core product categories.",
+     "href": "/products",
+     "image": "/images/product-khuleg.png"
+    },
+    {
+     "category": "ACTIVITIES",
+     "heading": "Let's Grow Fodder",
+     "desc": "Teaching herders in three provinces to grow their own fodder.",
+     "href": "/fodder",
+     "image": "/images/panel-machinery.jpg"
+    },
+    {
+     "category": "SUPPORT",
+     "heading": "Our advisors",
+     "desc": "On-staff advisors — doctors of agricultural science and livestock specialists.",
+     "href": "/about#advisors",
+     "image": "/images/chip-herd.png"
+    }
+   ],
+   "servicesHeading": "What we do",
+   "servicesIntro": "From crop seed to vegetable exports — five core lines of business.",
+   "services": [
+    {
+     "heading": "Import of crop seed",
+     "body": "Certified seed imported from internationally certified producers, with variety advice matched to field conditions.",
+     "image": "/images/panel-grain.jpg"
+    },
+    {
+     "heading": "Import of animal feed",
+     "body": "Compound feed from internationally certified producers, adapted to Mongolia's extreme climate and local livestock.",
+     "image": "/images/panel-feed.jpg"
+    },
+    {
+     "heading": "Crop farming",
+     "body": "We farm our own land using modern methods grounded in agricultural research, and share our field results openly.",
+     "image": "/images/panel-machinery.jpg"
+    },
+    {
+     "heading": "Import of food products",
+     "body": "Enriched wheat flour and refined sugar from internationally certified producers, supplied across Mongolia.",
+     "image": "/images/panel-food.jpg"
+    },
+    {
+     "heading": "Export of vegetables",
+     "body": "Mongolian-grown vegetables taken to export markets, widening sales opportunities for growers.",
+     "image": "/images/panel-vegetables.jpg"
+    }
+   ],
+   "teamHeading": "Our team",
+   "teamIntro": "A reliable supply chain rests on a single team.",
+   "director": {
+    "name": "Ya. Batjargal",
+    "role": "General Director",
+    "bio": "Oversees the import–export corridor and day-to-day company operations.",
+    "photo": "/images/director-batjargal.jpg"
+   },
+   "teamHighlight": "Behind every reliable shipment stands a team that works as one.",
+   "consultantsHeading": "In-house consultants",
+   "consultants": [
+    {
+     "name": "T. Khishigbuyan",
+     "title": "Lecturer at the Mongolian University of Life Sciences, pasture researcher and agronomist, PhD in Agricultural Science"
+    },
+    {
+     "name": "A. Erdenechimeg",
+     "title": "Lecturer at the Mongolian University of Life Sciences, feed and pasture researcher, PhD in Agricultural Science"
+    },
+    {
+     "name": "N. Sukhbaatar",
+     "title": "Lecturer at the Mongolian University of Life Sciences, PhD in Agricultural Science"
+    },
+    {
+     "name": "D. Narantsetseg",
+     "title": "Lead livestock specialist"
+    }
+   ]
+  },
+  "clients": [
+   {
+    "name": "Мет агро",
+    "logoLight": "/images/clients/light/metagro.png",
+    "logoColour": "/images/clients/colour/metagro.png"
+   },
+   {
+    "name": "Сүү ХК",
+    "logoLight": "/images/clients/light/suu.png",
+    "logoColour": "/images/clients/colour/suu.png"
+   },
+   {
+    "name": "АПУ дэйри",
+    "logoLight": "/images/clients/light/apu-dairy.png",
+    "logoColour": "/images/clients/colour/apu-dairy.png"
+   },
+   {
+    "name": "Xanadu Razorback",
+    "logoLight": "/images/clients/light/xanadu-razorback.png",
+    "logoColour": "/images/clients/colour/xanadu-razorback.png"
+   },
+   {
+    "name": "Харума фужи",
+    "logoLight": "/images/clients/light/kharuma-fuji.png",
+    "logoColour": "/images/clients/colour/kharuma-fuji.png"
+   },
+   {
+    "name": "Нүүдэлчин агро",
+    "logoLight": "/images/clients/light/nuudelchin-agro.png",
+    "logoColour": "/images/clients/colour/nuudelchin-agro.png"
+   },
+   {
+    "name": "Шимт агро",
+    "logoLight": "/images/clients/light/shimt-agro.png",
+    "logoColour": "/images/clients/colour/shimt-agro.png"
+   },
+   {
+    "name": "Мимо",
+    "logoLight": "/images/clients/light/mimo.png",
+    "logoColour": "/images/clients/colour/mimo.png"
+   }
+  ],
+  "productsPage": {
+   "hero": {
+    "eyebrow": "What we supply",
+    "title": "Feed and seed product catalogue",
+    "lede": "Certified feed and seed products adapted to Mongolian livestock and cropping conditions."
+   },
+   "packageHeading": "A complete solution for growing green fodder",
+   "packageLead": "Every purchase comes with four things included.",
+   "packageItems": [
+    {
+     "title": "A planting plan",
+     "body": "A ready-made plan covering plot size, seeding rate and timing."
+    },
+    {
+     "title": "The printed guide",
+     "body": "The full guide to growing green fodder on winter-camp ground."
+    },
+    {
+     "title": "Professional agronomist advice",
+     "body": "From our on-staff agronomists throughout the growing season."
+    },
+    {
+     "title": "A laboratory test certificate",
+     "body": "Every sack comes with a certificate from an accredited laboratory."
+    }
+   ],
+   "packageCta": "Let's Grow Fodder",
+   "packageCtaHref": "/fodder",
+   "chips": [
+    "All",
+    "Feed",
+    "Seed"
+   ]
+  },
+  "products": [
+   {
+    "slug": "khuleg",
+    "badge": "ХҮЛЭГ",
+    "title": "Feed oats for racehorses",
+    "image": "/images/product-khuleg.png",
+    "description": "Cleaned whole oats for racehorse rations. Energy-dense and gentle on digestion.",
+    "category": "feed"
+   },
+   {
+    "slug": "nakhia",
+    "badge": "НАХИА",
+    "title": "Seed oats for green fodder",
+    "image": "/images/product-nakhia.png",
+    "description": "Certified seed oats for growing green fodder. High germination rate.",
+    "category": "seed"
+   },
+   {
+    "slug": "undraa",
+    "badge": "УНДРАА",
+    "title": "High-energy pelleted lactation feed for dairy cattle",
+    "image": "/images/product-undraa.png",
+    "description": "Formulated to support milk yield, enriched with protein and minerals.",
+    "category": "feed"
+   },
+   {
+    "slug": "turuu",
+    "badge": "ТҮРҮҮ",
+    "title": "Complete-formula pelleted feed for racehorses",
+    "image": "/images/product-turuu.png",
+    "description": "For horses in training and competition.",
+    "category": "feed"
+   },
+   {
+    "slug": "tavan-khoshuu",
+    "badge": "ТАВАН ХОШУУ",
+    "title": "Universal pelleted feed for all five livestock types",
+    "image": "/images/product-tavan-khoshuu.png",
+    "description": "Steady nutrition through winter and spring.",
+    "category": "feed"
+   }
+  ],
+  "productUi": {
+   "back": "← Back to products",
+   "quote": "Request a quote"
+  },
+  "fodder": {
+   "hero": {
+    "eyebrow": "THE LET'S GROW FODDER MOVEMENT",
+    "title": "A guide to growing green fodder on winter-camp ground",
+    "lede": "No machinery needed. Sow with a spade, harvest with a scythe."
+   },
+   "statFigure": "10,000+",
+   "statLabel": "herders trained",
+   "statSupporting": "Training is delivered directly at herders' camps, or as open field days — a single day draws over 300 herders.",
+   "statRow": [
+    {
+     "value": "3",
+     "label": "provinces"
+    },
+    {
+     "value": "5+",
+     "label": "ha"
+    },
+    {
+     "value": "100%",
+     "label": "self-funded"
+    }
+   ],
+   "aboutHeading": "About the movement",
+   "aboutParagraphs": [
+    {
+     "text": "On our own initiative and with our own funding, we run the \"Let's Grow Fodder\" movement, teaching herders in Arkhangai, Töv and Dundgovi provinces to grow their own feed. We visit each household's winter camp to train in practice, and supply certified seed of the highest quality."
+    },
+    {
+     "text": "In the first years, herders began by planting in the manure ground of their winter shelters. Today they are buying small-scale machinery and independently cropping more than five hectares."
+    }
+   ],
+   "quote": "1 sack of seed = 1 porter-load of green fodder",
+   "cropsHeading": "Fodder crops",
+   "cropsIntro": "Oats, barley, peas and maize can all be grown for green fodder, either on their own or as a mix.",
+   "crops": [
+    {
+     "name": "Oats",
+     "body": "The annual best suited to green fodder. Vigorous and fast-growing, with broad flag leaves that give a heavy yield. We recommend the Sayan and Rovestnik varieties, adapted to Mongolia's climate and soil structure.",
+     "image": "/images/fodder/crop-oats.jpg"
+    },
+    {
+     "name": "Barley",
+     "body": "An annual cereal. Highly digestible and nutritious, with little husk, strong vigour, good drought tolerance, and the useful property of suppressing weeds. Suitable for both small and large livestock, alone or mixed with oats and peas.",
+     "image": "/images/fodder/crop-barley.jpg"
+    },
+    {
+     "name": "Peas",
+     "body": "An annual legume. Rich in protein and highly digestible, and it fixes nitrogen in the soil, acting as a fertiliser. Grown in a mix with oats and barley, it improves the quality of the green fodder.",
+     "image": "/images/fodder/crop-peas.jpg"
+    },
+    {
+     "name": "Maize",
+     "body": "An annual cereal. Digestible and nutritious, producing a high green mass. Made into good silage and added to dairy cow rations, it raises milk yield, and quality silage stores well for long periods.",
+     "image": "/images/fodder/crop-maize.jpg"
+    }
+   ],
+   "watchHeading": "Growing green fodder on winter-camp ground — what to watch for",
+   "watchItems": [
+    {
+     "title": "Choosing seed",
+     "body": "Choose certified seed with strong germination and vigour, high purity, and a test certificate from an accredited laboratory."
+    },
+    {
+     "title": "Protecting the plot from livestock",
+     "body": "When planting on winter-camp ground, the plot must be fenced to keep livestock off it."
+    },
+    {
+     "title": "Sowing and harvest timing",
+     "body": "Green fodder can be sown from early June through the end of July, and is ready to harvest in 45–60 days."
+    },
+    {
+     "title": "Sowing method",
+     "body": "Level the loose manure ground of the winter shelter and broadcast the seed evenly, then cover it with 3–5 cm of manure."
+    },
+    {
+     "title": "Watering",
+     "body": "No watering is required when growing green fodder on winter-camp ground."
+    }
+   ],
+   "stepsHeading": "The planting sequence",
+   "steps": [
+    {
+     "body": "Fencing the plot to keep livestock out is the most important step. Even when planting on camp ground, add a fence and make sure no animals get in.",
+     "image": "/images/fodder/step-1.jpg"
+    },
+    {
+     "body": "Clear the dry dung and crust from the ground, setting a portion aside in the corner of the fence to cover the seed later. Level the manure surface of the plot.",
+     "image": "/images/fodder/step-2.jpg"
+    },
+    {
+     "body": "Calculate roughly one 40 kg sack of seed per 45 m × 45 m plot. Sowing more or less than this reduces the yield. (About 18 g of seed per square metre.)",
+     "image": "/images/fodder/step-3.jpg"
+    },
+    {
+     "body": "Cover the broadcast seed with about 3–5 cm of manure.",
+     "image": "/images/fodder/step-4.jpg"
+    }
+   ],
+   "videosHeading": "Video guides",
+   "videosIntro": "We share the knowledge of our on-staff agronomists, livestock specialists and researchers openly, as video.",
+   "videos": [
+    {
+     "title": "Advice №1 — How to grow green fodder",
+     "youtubeId": "Kdwq7YLwTXs"
+    }
+   ],
+   "channelLabel": "Watch all videos on YouTube",
+   "channelUrl": "https://www.youtube.com/@primeragrollc7413",
+   "contactHeading": "Contact",
+   "facebookLinkLabel": "Пример Агро ХХК",
+   "messengerLinkLabel": "Мессенжерээр бичих"
+  },
+  "cop17": {
+   "hero": {
+    "eyebrow": "COP17",
+    "title": "UNCCD COP17 in Mongolia",
+    "lede": "From 17 to 28 August 2026, Ulaanbaatar hosted the 17th session of the Conference of the Parties to the UN Convention to Combat Desertification (UNCCD)."
+   },
+   "factsHeading": "At a glance",
+   "facts": [
+    {
+     "label": "Dates",
+     "value": "17–28 August 2026"
+    },
+    {
+     "label": "Venue",
+     "value": "Ulaanbaatar, Mongolia"
+    },
+    {
+     "label": "Theme",
+     "value": "“Restoring Land. Restoring Hope.”"
+    },
+    {
+     "label": "Parties",
+     "value": "197 Parties to the Convention"
+    }
+   ],
+   "proseA": {
+    "heading": "Rangelands in focus",
+    "paragraphs": [
+     {
+      "text": "COP17 coincided with the UN International Year of Rangelands and Pastoralists (IYRP 2026), which put rangelands at the centre of the agenda."
+     },
+     {
+      "text": "Rangelands cover more than half of the world's land surface, support around 500 million people, and provide roughly one sixth of global nutrition."
+     },
+     {
+      "text": "Parties negotiated on sustainable rangeland management, drought resilience, restoring degraded land, and strengthening the participation of herders and rangeland users, adopting resolutions and decisions on the future implementation of the Convention."
+     }
+    ]
+   },
+   "videosHeading": "Premier Agro at COP17",
+   "videosIntro": "Premier Agro took part in COP17 in Ulaanbaatar.",
+   "videos": [
+    {
+     "facebookUrl": "https%3A%2F%2Fwww.facebook.com%2Freel%2F1396176692478135"
+    },
+    {
+     "facebookUrl": ""
+    },
+    {
+     "facebookUrl": ""
+    }
+   ],
+   "comingSoon": "Video coming soon",
+   "proseB": {
+    "heading": "Why it matters for our sector",
+    "paragraphs": [
+     {
+      "text": "Mongolia's livestock and cropping sectors sit at the centre of these questions. Certified seed, quality feed and sound agronomic practice are part of how pressure on rangeland is relieved and how feed supply is stabilised through hard seasons."
+     },
+     {
+      "text": "Premier Agro contributes to this through feed and seed supply, and through training herders to grow their own fodder."
+     }
+    ]
+   }
+  },
+  "about": {
+   "hero": {
+    "eyebrow": "About us",
+    "title": "Not volume, but assurance",
+    "lede": "For over ten years, we've led the import of grain and animal feed in Mongolia — treating supply assurance as our top priority."
+   },
+   "introHeading": "Guaranteed supply, expert advice",
+   "stats": [
+    {
+     "value": "10+",
+     "label": "Years in the market"
+    },
+    {
+     "value": "5",
+     "label": "Lines of business"
+    },
+    {
+     "value": "3",
+     "label": "Markets served"
+    }
+   ],
+   "introBody": "We work with internationally certified producers to supply feed and seed adapted to Mongolian livestock and cropping conditions, and have done so for over 10 years.",
+   "directorMessage": [
+    {
+     "text": "Dear valued clients and partners,"
+    },
+    {
+     "text": "For more than 10 years, we have operated steadily in Mongolia's grain and animal feed sector, remaining a reliable supplier to our market."
+    },
+    {
+     "text": "For us, success is never measured by volume alone. What matters most is quality, assurance, and stability."
+    },
+    {
+     "text": "We supply certified seed for every type of crop grown for fodder in line with the relevant standards and quality requirements, and we bring animal feed products to market tailored to Mongolia's climate, livestock characteristics, and herders' needs."
+    },
+    {
+     "text": "At the same time, we aim to be more than just a supplier — we want to contribute to the sustainable development of our industry. To make a real contribution against desertification and pasture degradation in Mongolia, we launched the “Let's Grow Fodder” movement on our own initiative and funding, running hands-on fodder-growing training for herders in Arkhangai, Töv and Dundgovi provinces."
+    },
+    {
+     "text": "We believe that every herder being able to grow their own fodder is a crucial step toward easing pressure on pastureland and securing the long-term stability of livestock farming."
+    },
+    {
+     "text": "Going forward, we will continue to uphold quality, assurance, and responsibility, and to work toward making a real contribution to the development of Mongolia's livestock sector."
+    },
+    {
+     "text": "Thank you to everyone who trusts and works with us."
+    },
+    {
+     "text": "Sincerely,"
+    }
+   ],
+   "directorName": "Ya. Batjargal",
+   "directorRole": "General Director",
+   "advisorsHeading": "Our advisors",
+   "advisors": [
+    {
+     "name": "T. Khishigbuyan",
+     "credentials": [
+      {
+       "text": "Doctor of Agricultural Sciences"
+      },
+      {
+       "text": "Lecturer, Mongolian University of Life Sciences"
+      },
+      {
+       "text": "Rangeland researcher and agronomist"
+      }
+     ]
+    },
+    {
+     "name": "A. Erdenechimeg",
+     "credentials": [
+      {
+       "text": "Doctor of Agricultural Sciences"
+      },
+      {
+       "text": "Lecturer, Mongolian University of Life Sciences"
+      },
+      {
+       "text": "Feed and rangeland researcher"
+      }
+     ]
+    },
+    {
+     "name": "N. Sukhbaatar",
+     "credentials": [
+      {
+       "text": "Doctor of Agricultural Sciences"
+      },
+      {
+       "text": "Lecturer, Mongolian University of Life Sciences"
+      }
+     ]
+    },
+    {
+     "name": "D. Narantsetseg",
+     "credentials": [
+      {
+       "text": "Leading Livestock Specialist"
+      }
+     ]
+    }
+   ],
+   "fodderHeading": "“Let's Grow Fodder”",
+   "fodderParagraphs": [
+    {
+     "text": "On our own initiative and with our own funding, we run the “Let's Grow Fodder” movement, teaching herders in Arkhangai, Töv and Dundgovi provinces to grow their own feed. We visit each household's winter camp to train in practice, and supply certified seed of the highest quality."
+    },
+    {
+     "text": "In the first years, herders began by planting in the manure ground of their winter shelters. Today they are buying small-scale machinery and independently cropping more than five hectares. That progression is the real measure of our work."
+    }
+   ],
+   "fodderImage": "/images/panel-vegetables.jpg",
+   "fodderStats": [
+    {
+     "value": "3",
+     "label": "provinces"
+    },
+    {
+     "value": "5+",
+     "label": "ha"
+    },
+    {
+     "value": "100%",
+     "label": "self-funded"
+    }
+   ],
+   "clientsHeading": "Clients",
+   "clientsIntro": "We supply Mongolia's largest agricultural enterprises and feed manufacturers on a continuing basis.",
+   "clientGroups": [
+    {
+     "title": "Beef",
+     "items": [
+      {
+       "text": "MCS LLC's Met Agro"
+      },
+      {
+       "text": "Xanadu Razorback LLC"
+      }
+     ]
+    },
+    {
+     "title": "Dairy",
+     "items": [
+      {
+       "text": "Suu JSC"
+      },
+      {
+       "text": "APU Dairy LLC"
+      },
+      {
+       "text": "Haruma Fuji"
+      },
+      {
+       "text": "Nomad Agro"
+      }
+     ]
+    },
+    {
+     "title": "Crop farming",
+     "items": [
+      {
+       "text": "Mongol Gazar Shim LLC"
+      },
+      {
+       "text": "Shimt Agro LLC"
+      }
+     ]
+    },
+    {
+     "title": "Feed manufacturers",
+     "items": [
+      {
+       "text": "Agro Feed"
+      },
+      {
+       "text": "Bayalag Feed"
+      },
+      {
+       "text": "Mimo"
+      }
+     ]
+    }
+   ],
+   "partnershipsHeading": "Partnerships and environment",
+   "partnerships": [
+    {
+     "text": "Premier Agro LLC is a Platinum-tier member of the Mongolian National Chamber of Commerce and Industry."
+    },
+    {
+     "text": "We work closely with the agricultural specialists in the Governor's Offices of all 21 provinces of Mongolia, supplying feed at reduced rates during severe winters and running training for herders."
+    },
+    {
+     "text": "In support of non-profit conservation work, we have donated feed to the Gobi bear conservation project and to the Bugat wildlife breeding centre. We also supply UN and KOICA grain and feed projects for herders at discounted rates."
+    }
+   ],
+   "ctaHeading": "Want to work with us?",
+   "ctaLede": "Get in touch to discuss supply, distribution or sourcing partnerships.",
+   "ctaButton": "Contact us"
+  },
+  "contact": {
+   "hero": {
+    "eyebrow": "Get in touch",
+    "title": "Let's work together",
+    "lede": "Whether you're sourcing certified feed and seed or exploring a distribution partnership — we'd like to hear from you."
+   },
+   "infoHeading": "Let's work together",
+   "formHeading": "Send us a message",
+   "formIntro": "We usually reply within one business day.",
+   "labels": {
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message"
+   },
+   "submit": "Send message"
+  },
+  "langLabels": [
+   "МН",
+   "EN",
+   "中文"
+  ]
+ },
+ "zh": {
+  "settings": {
+   "brandSub": "农产品\n饲料与种子供应",
+   "logo": "/images/logo-full-zh.png",
+   "logoAlt": "Premier Agro",
+   "metaTitle": "Premier Agro — 饲料与种子供应",
+   "metaDescription": "为蒙古畜牧业与种植业提供经过认证的饲料与种子的授权供应商。",
+   "membershipLabel": "会员资格",
+   "membershipText": "蒙古国工商会白金会员",
+   "copyright": "© 2026 Пример агро ХХК · Premier Agro LLC"
+  },
+  "nav": [
+   {
+    "label": "业务领域",
+    "href": "#services"
+   },
+   {
+    "label": "产品",
+    "href": "/products"
+   },
+   {
+    "label": "种植饲料",
+    "href": "/fodder"
+   },
+   {
+    "label": "COP17",
+    "href": "/cop17"
+   },
+   {
+    "label": "关于我们",
+    "href": "/about"
+   },
+   {
+    "label": "联系我们",
+    "href": "/contact"
+   }
+  ],
+  "footerNav": [
+   {
+    "label": "业务领域",
+    "href": "#services"
+   },
+   {
+    "label": "关于我们",
+    "href": "/about"
+   },
+   {
+    "label": "联系我们",
+    "href": "/contact"
+   }
+  ],
+  "contactInfo": {
+   "heading": "期待与您合作",
+   "lede": "无论您是希望采购认证饲料与种子，还是探讨经销合作——我们都期待听到您的想法。",
+   "emailButton": "发送邮件",
+   "addressLabel": "地址",
+   "address": "蒙古国乌兰巴托市成吉勒泰区第五分区 Ikh Toiruu 大街 Premium Palace",
+   "phoneLabel": "电话",
+   "phone": "7575-1525",
+   "emailLabel": "邮箱",
+   "email": "info@premieragro.mn"
+  },
+  "home": {
+   "heroKicker": "农产品",
+   "heroTitle": "饲料与种子供应",
+   "heroSub": "十年来，为蒙古畜牧业与种植业供应经过认证的饲料与种子。",
+   "heroCta": "寻求合作",
+   "heroStats": [
+    {
+     "value": 10,
+     "suffix": "+",
+     "label": "深耕市场年数"
+    },
+    {
+     "value": 5,
+     "suffix": "",
+     "label": "主要业务领域"
+    },
+    {
+     "value": 3,
+     "suffix": "",
+     "label": "覆盖市场"
+    },
+    {
+     "value": 10000,
+     "suffix": "+",
+     "label": "名牧民"
+    }
+   ],
+   "clientsCaption": "与蒙古领先的农业企业携手合作",
+   "statementLines": [
+    {
+     "text": "认证种子"
+    },
+    {
+     "text": "优质饲料"
+    },
+    {
+     "text": "专业指导"
+    }
+   ],
+   "statementLede": "种植方案、种植手册、农艺师指导与实验室检测——服务随产品一同提供。",
+   "statementCards": [
+    {
+     "category": "产品目录",
+     "heading": "产品",
+     "desc": "五大核心产品类别。",
+     "href": "/products",
+     "image": "/images/product-khuleg.png"
+    },
+    {
+     "category": "业务领域",
+     "heading": "种植饲料",
+     "desc": "培训三个省的牧民自行种植饲料。",
+     "href": "/fodder",
+     "image": "/images/panel-machinery.jpg"
+    },
+    {
+     "category": "支持",
+     "heading": "专家顾问",
+     "desc": "由农业科学博士与畜牧专家组成的专职顾问团队。",
+     "href": "/about#advisors",
+     "image": "/images/chip-herd.png"
+    }
+   ],
+   "servicesHeading": "我们的业务",
+   "servicesIntro": "从农作物种子到蔬菜出口——五大核心业务。",
+   "services": [
+    {
+     "heading": "农作物种子的进口",
+     "body": "从国际认证生产商进口经认证的种子，并根据田间条件提供品种选择建议。",
+     "image": "/images/panel-grain.jpg"
+    },
+    {
+     "heading": "饲料的进口",
+     "body": "引进国际认证生产商的配合饲料，并根据蒙古极端气候与本地牲畜特性进行定制。",
+     "image": "/images/panel-feed.jpg"
+    },
+    {
+     "heading": "农作物种植",
+     "body": "在自有农田引进现代技术，依托农业科研开展生产，并向客户公开田间试验结果。",
+     "image": "/images/panel-machinery.jpg"
+    },
+    {
+     "heading": "食品的进口",
+     "body": "从国际认证生产商进口营养强化小麦粉与精制糖，供应蒙古消费者。",
+     "image": "/images/panel-food.jpg"
+    },
+    {
+     "heading": "蔬菜的出口",
+     "body": "将蒙古种植的蔬菜推向出口市场，拓宽种植者的销售渠道。",
+     "image": "/images/panel-vegetables.jpg"
+    }
+   ],
+   "teamHeading": "我们的团队",
+   "teamIntro": "可靠的供应链，源于一支团结的团队。",
+   "director": {
+    "name": "Ya. Batjargal",
+    "role": "总经理",
+    "bio": "全面负责进出口业务及公司日常运营。",
+    "photo": "/images/director-batjargal.jpg"
+   },
+   "teamHighlight": "可靠供应的背后，是一支团结一致的团队。",
+   "consultantsHeading": "常聘顾问",
+   "consultants": [
+    {
+     "name": "T. Khishigbuyan",
+     "title": "蒙古国立生命科学大学讲师，草原研究员兼农艺师，农业科学博士"
+    },
+    {
+     "name": "A. Erdenechimeg",
+     "title": "蒙古国立生命科学大学讲师，饲料与草原研究员，农业科学博士"
+    },
+    {
+     "name": "N. Sukhbaatar",
+     "title": "蒙古国立生命科学大学讲师，农业科学博士"
+    },
+    {
+     "name": "D. Narantsetseg",
+     "title": "首席畜牧专家"
+    }
+   ]
+  },
+  "clients": [
+   {
+    "name": "Мет агро",
+    "logoLight": "/images/clients/light/metagro.png",
+    "logoColour": "/images/clients/colour/metagro.png"
+   },
+   {
+    "name": "Сүү ХК",
+    "logoLight": "/images/clients/light/suu.png",
+    "logoColour": "/images/clients/colour/suu.png"
+   },
+   {
+    "name": "АПУ дэйри",
+    "logoLight": "/images/clients/light/apu-dairy.png",
+    "logoColour": "/images/clients/colour/apu-dairy.png"
+   },
+   {
+    "name": "Xanadu Razorback",
+    "logoLight": "/images/clients/light/xanadu-razorback.png",
+    "logoColour": "/images/clients/colour/xanadu-razorback.png"
+   },
+   {
+    "name": "Харума фужи",
+    "logoLight": "/images/clients/light/kharuma-fuji.png",
+    "logoColour": "/images/clients/colour/kharuma-fuji.png"
+   },
+   {
+    "name": "Нүүдэлчин агро",
+    "logoLight": "/images/clients/light/nuudelchin-agro.png",
+    "logoColour": "/images/clients/colour/nuudelchin-agro.png"
+   },
+   {
+    "name": "Шимт агро",
+    "logoLight": "/images/clients/light/shimt-agro.png",
+    "logoColour": "/images/clients/colour/shimt-agro.png"
+   },
+   {
+    "name": "Мимо",
+    "logoLight": "/images/clients/light/mimo.png",
+    "logoColour": "/images/clients/colour/mimo.png"
+   }
+  ],
+  "productsPage": {
+   "hero": {
+    "eyebrow": "我们的供应",
+    "title": "饲料与种子产品目录",
+    "lede": "适应蒙古畜牧与耕作条件的认证饲料与种子产品。"
+   },
+   "packageHeading": "青饲料种植综合解决方案",
+   "packageLead": "每笔采购均免费附赠以下四项服务。",
+   "packageItems": [
+    {
+     "title": "种植方案",
+     "body": "涵盖地块面积、播种量与时间安排的现成方案。"
+    },
+    {
+     "title": "种植手册",
+     "body": "在冬营地种植青饲料的完整指南。"
+    },
+    {
+     "title": "专业农艺师指导",
+     "body": "在整个生长季可获得我们专职农艺师的指导。"
+    },
+    {
+     "title": "实验室检测报告",
+     "body": "每袋均附有权威实验室出具的检测报告。"
+    }
+   ],
+   "packageCta": "种植饲料",
+   "packageCtaHref": "/fodder",
+   "chips": [
+    "全部",
+    "饲料",
+    "种子"
+   ]
+  },
+  "products": [
+   {
+    "slug": "khuleg",
+    "badge": "ХҮЛЭГ",
+    "title": "赛马饲用燕麦",
+    "image": "/images/product-khuleg.png",
+    "description": "供赛马饲喂的精选整粒燕麦，能量密度高，易于消化。",
+    "category": "feed"
+   },
+   {
+    "slug": "nakhia",
+    "badge": "НАХИА",
+    "title": "青饲料用种子燕麦",
+    "image": "/images/product-nakhia.png",
+    "description": "用于种植青饲料的认证燕麦种子，发芽率高。",
+    "category": "seed"
+   },
+   {
+    "slug": "undraa",
+    "badge": "УНДРАА",
+    "title": "奶牛催乳高能颗粒饲料",
+    "image": "/images/product-undraa.png",
+    "description": "为提高奶牛产奶量配制，富含蛋白质与矿物质。",
+    "category": "feed"
+   },
+   {
+    "slug": "turuu",
+    "badge": "ТҮРҮҮ",
+    "title": "赛马全价高能颗粒饲料",
+    "image": "/images/product-turuu.png",
+    "description": "适用于训练与比赛期的赛马。",
+    "category": "feed"
+   },
+   {
+    "slug": "tavan-khoshuu",
+    "badge": "ТАВАН ХОШУУ",
+    "title": "五畜通用颗粒饲料",
+    "image": "/images/product-tavan-khoshuu.png",
+    "description": "在冬春困难季节提供稳定营养。",
+    "category": "feed"
+   }
+  ],
+  "productUi": {
+   "back": "← 返回产品列表",
+   "quote": "获取报价"
+  },
+  "fodder": {
+   "hero": {
+    "eyebrow": "“种植饲料”行动",
+    "title": "在冬营地种植青饲料指南",
+    "lede": "无需机械。用铁锹播种，用镰刀收割。"
+   },
+   "statFigure": "10,000+",
+   "statLabel": "名牧民接受培训",
+   "statSupporting": "培训直接在牧民营地进行，或以现场开放日形式举办，单场活动可吸引300多名牧民参加。",
+   "statRow": [
+    {
+     "value": "3",
+     "label": "个省"
+    },
+    {
+     "value": "5+",
+     "label": "公顷"
+    },
+    {
+     "value": "100%",
+     "label": "自筹资金"
+    }
+   ],
+   "aboutHeading": "关于本行动",
+   "aboutParagraphs": [
+    {
+     "text": "我们以自身倡议和自有资金开展“种植饲料”行动，培训后杭爱省、中央省和中戈壁省的牧民自行种植饲料。我们走进每一户人家的冬营地进行实践教学，并提供最优质的认证种子。"
+    },
+    {
+     "text": "最初几年，牧民们在冬营地的畜粪地上试种；如今他们已购置小型农机，自主耕种五公顷以上的土地。"
+    }
+   ],
+   "quote": "1袋种子 = 1车青饲料",
+   "cropsHeading": "饲料作物",
+   "cropsIntro": "燕麦、大麦、豌豆和玉米均可作为青饲料种植，可单播或混播。",
+   "crops": [
+    {
+     "name": "燕麦",
+     "body": "最适合作青饲料的一年生作物。生长势强、速度快，旗叶宽大，产量高。推荐适应蒙古气候与土壤条件的萨扬和罗维斯特尼克品种。",
+     "image": "/images/fodder/crop-oats.jpg"
+    },
+    {
+     "name": "大麦",
+     "body": "一年生禾本科作物。消化率与营养价值高，外壳少，长势强，耐旱，并能抑制杂草。适用于大小牲畜，可单播或与燕麦、豌豆混播。",
+     "image": "/images/fodder/crop-barley.jpg"
+    },
+    {
+     "name": "豌豆",
+     "body": "一年生豆科作物。蛋白质丰富、消化率高，并能在土壤中固氮，起到肥田作用。与燕麦、大麦混播可提升青饲料品质。",
+     "image": "/images/fodder/crop-peas.jpg"
+    },
+    {
+     "name": "玉米",
+     "body": "一年生禾本科作物。易消化、营养好，青贮产量高。制成优质青贮料并加入奶牛日粮可提高产奶量，且优质青贮可长期贮存。",
+     "image": "/images/fodder/crop-maize.jpg"
+    }
+   ],
+   "watchHeading": "在冬营地种植青饲料需注意什么？",
+   "watchItems": [
+    {
+     "title": "种子选择",
+     "body": "应选择发芽率与长势良好、纯度高、并有权威实验室检测报告的认证种子。"
+    },
+    {
+     "title": "防止牲畜进入",
+     "body": "在冬营地种植时，必须围栏保护地块，防止牲畜踩踏。"
+    },
+    {
+     "title": "播种与收获时间",
+     "body": "青饲料可在6月初至7月底播种，45–60天成熟收割。"
+    },
+    {
+     "title": "播种方法",
+     "body": "将冬营地松散的畜粪地整平，均匀撒播种子，再覆盖3–5厘米厚的畜粪。"
+    },
+    {
+     "title": "灌溉",
+     "body": "在冬营地种植青饲料无需灌溉。"
+    }
+   ],
+   "stepsHeading": "种植步骤",
+   "steps": [
+    {
+     "body": "围栏防止牲畜进入是最关键的一步。即便在营地内种植，也应额外围护，确保牲畜无法进入。",
+     "image": "/images/fodder/step-1.jpg"
+    },
+    {
+     "body": "清理地面上的干粪与结壳，将一部分堆放在围栏角落，留作后续覆盖种子之用。将地块的粪土表面整平。",
+     "image": "/images/fodder/step-2.jpg"
+    },
+    {
+     "body": "用种量约为每45米×45米地块一袋40公斤。播量过多或过少都会降低产量。（约每平方米18克种子。）",
+     "image": "/images/fodder/step-3.jpg"
+    },
+    {
+     "body": "在撒播的种子上覆盖约3–5厘米厚的畜粪。",
+     "image": "/images/fodder/step-4.jpg"
+    }
+   ],
+   "videosHeading": "视频指导",
+   "videosIntro": "我们以视频形式公开分享专职农艺师、畜牧专家与研究人员的知识。",
+   "videos": [
+    {
+     "title": "建议 №1 — 如何种植青饲料",
+     "youtubeId": "Kdwq7YLwTXs"
+    }
+   ],
+   "channelLabel": "在YouTube观看全部视频",
+   "channelUrl": "https://www.youtube.com/@primeragrollc7413",
+   "contactHeading": "联系我们",
+   "facebookLinkLabel": "Пример Агро ХХК",
+   "messengerLinkLabel": "Мессенжерээр бичих"
+  },
+  "cop17": {
+   "hero": {
+    "eyebrow": "COP17",
+    "title": "《联合国防治荒漠化公约》COP17",
+    "lede": "2026年8月17日至28日，《联合国防治荒漠化公约》（UNCCD）第十七次缔约方大会在蒙古国乌兰巴托举行。"
+   },
+   "factsHeading": "概览",
+   "facts": [
+    {
+     "label": "日期",
+     "value": "2026年8月17日至28日"
+    },
+    {
+     "label": "地点",
+     "value": "蒙古国乌兰巴托"
+    },
+    {
+     "label": "主题",
+     "value": "“Restoring Land. Restoring Hope.”——修复土地，重塑希望"
+    },
+    {
+     "label": "缔约方",
+     "value": "公约197个缔约方"
+    }
+   ],
+   "proseA": {
+    "heading": "聚焦草原",
+    "paragraphs": [
+     {
+      "text": "COP17 恰逢联合国“国际草原与牧民年”（IYRP 2026），草原议题成为大会讨论的核心。"
+     },
+     {
+      "text": "全球草原覆盖超过一半的陆地面积，支撑着约5亿人的生计，并提供全球约六分之一的营养来源。"
+     },
+     {
+      "text": "缔约方就草原可持续管理、抗旱韧性、退化土地修复，以及加强牧民与草原使用者的参与等议题进行谈判，并通过了相关决议和决定。"
+     }
+    ]
+   },
+   "videosHeading": "Пример Агро 在 COP17",
+   "videosIntro": "Пример Агро 参加了在乌兰巴托举行的 COP17。",
+   "videos": [
+    {
+     "facebookUrl": "https%3A%2F%2Fwww.facebook.com%2Freel%2F1396176692478135"
+    },
+    {
+     "facebookUrl": ""
+    },
+    {
+     "facebookUrl": ""
+    }
+   ],
+   "comingSoon": "视频即将上线",
+   "proseB": {
+    "heading": "与我们行业的关联",
+    "paragraphs": [
+     {
+      "text": "蒙古国的畜牧业与种植业正处于这些议题的核心。认证种子、优质饲料和科学的农艺实践，是减轻草原压力、在困难季节稳定饲料供应的重要途径。"
+     },
+     {
+      "text": "Пример Агро 通过饲料与种子供应，以及培训牧民自种饲草，为此贡献力量。"
+     }
+    ]
+   }
+  },
+  "about": {
+   "hero": {
+    "eyebrow": "关于我们",
+    "title": "不是数量，而是保证",
+    "lede": "十年来，我们一直引领蒙古的粮食与饲料进口，将供应保证作为首要目标。"
+   },
+   "introHeading": "可靠供应，专业服务",
+   "stats": [
+    {
+     "value": "10+",
+     "label": "深耕市场年数"
+    },
+    {
+     "value": "5",
+     "label": "主要业务领域"
+    },
+    {
+     "value": "3",
+     "label": "覆盖市场"
+    }
+   ],
+   "introBody": "我们与国际认证生产商合作，供应适应蒙古畜牧与耕作条件的饲料与种子，已持续十年。",
+   "directorMessage": [
+    {
+     "text": "尊敬的客户与合作伙伴，您好。"
+    },
+    {
+     "text": "十多年来，我们在蒙古国的粮食与畜牧饲料领域持续稳健经营，始终是市场上值得信赖的供应商。"
+    },
+    {
+     "text": "对我们而言，成功从不仅仅以数量衡量。品质、保证与稳定性才是最重要的。"
+    },
+    {
+     "text": "我们按照相关标准与质量要求，供应各类饲用作物的认证种子，并根据蒙古的气候条件、畜牧特点及牧民需求，将畜牧饲料产品推向市场。"
+    },
+    {
+     "text": "与此同时，我们不满足于仅做供应商，更致力于为行业的可持续发展贡献力量。为切实应对蒙古的荒漠化与草场退化问题，我们自主发起并出资开展\"种植饲料\"行动，在后杭爱省、中央省和中戈壁省为牧民组织了饲料种植实践培训。"
+    },
+    {
+     "text": "我们相信，让每一位牧民都能自行种植饲料，是减轻草场负担、保障畜牧业长期稳定发展的关键一步。"
+    },
+    {
+     "text": "未来，我们将继续坚持品质、保证与责任，为蒙古畜牧业的发展做出切实贡献。"
+    },
+    {
+     "text": "感谢一直信任并与我们携手合作的各位。"
+    },
+    {
+     "text": "此致，"
+    }
+   ],
+   "directorName": "Ya. Batjargal",
+   "directorRole": "总经理",
+   "advisorsHeading": "专家顾问团队",
+   "advisors": [
+    {
+     "name": "T. Khishigbuyan",
+     "credentials": [
+      {
+       "text": "农业科学博士"
+      },
+      {
+       "text": "蒙古国生命科学大学讲师"
+      },
+      {
+       "text": "草场研究员、农艺师"
+      }
+     ]
+    },
+    {
+     "name": "A. Erdenechimeg",
+     "credentials": [
+      {
+       "text": "农业科学博士"
+      },
+      {
+       "text": "蒙古国生命科学大学讲师"
+      },
+      {
+       "text": "饲料与草场研究员"
+      }
+     ]
+    },
+    {
+     "name": "N. Sukhbaatar",
+     "credentials": [
+      {
+       "text": "农业科学博士"
+      },
+      {
+       "text": "蒙古国生命科学大学讲师"
+      }
+     ]
+    },
+    {
+     "name": "D. Narantsetseg",
+     "credentials": [
+      {
+       "text": "高级畜牧专家"
+      }
+     ]
+    }
+   ],
+   "fodderHeading": "“种植饲料”行动",
+   "fodderParagraphs": [
+    {
+     "text": "我们以自身倡议和自有资金开展“种植饲料”行动，培训后杭爱省、中央省和中戈壁省的牧民自行种植饲料。我们走进每一户人家的冬营地进行实践教学，并提供最优质的认证种子。"
+    },
+    {
+     "text": "最初几年，牧民们在冬营地的畜粪地上试种；如今他们已购置小型农机，自主耕种五公顷以上的土地。这一进步，是我们工作最真实的成果。"
+    }
+   ],
+   "fodderImage": "/images/panel-vegetables.jpg",
+   "fodderStats": [
+    {
+     "value": "3",
+     "label": "个省"
+    },
+    {
+     "value": "5+",
+     "label": "公顷"
+    },
+    {
+     "value": "100%",
+     "label": "自筹资金"
+    }
+   ],
+   "clientsHeading": "合作客户",
+   "clientsIntro": "我们长期为蒙古大型农业企业与饲料生产商供货。",
+   "clientGroups": [
+    {
+     "title": "肉牛养殖",
+     "items": [
+      {
+       "text": "MCS有限公司旗下Met Agro"
+      },
+      {
+       "text": "Xanadu Razorback有限公司"
+      }
+     ]
+    },
+    {
+     "title": "乳业",
+     "items": [
+      {
+       "text": "Suu股份公司"
+      },
+      {
+       "text": "APU Dairy有限公司"
+      },
+      {
+       "text": "Haruma Fuji"
+      },
+      {
+       "text": "Nomad Agro"
+      }
+     ]
+    },
+    {
+     "title": "种植业",
+     "items": [
+      {
+       "text": "Mongol Gazar Shim有限公司"
+      },
+      {
+       "text": "Shimt Agro有限公司"
+      }
+     ]
+    },
+    {
+     "title": "饲料生产商",
+     "items": [
+      {
+       "text": "Agro Feed"
+      },
+      {
+       "text": "Bayalag Feed"
+      },
+      {
+       "text": "Mimo"
+      }
+     ]
+    }
+   ],
+   "partnershipsHeading": "合作与环境",
+   "partnerships": [
+    {
+     "text": "普瑞米尔农业有限公司是蒙古国工商会白金级会员单位。"
+    },
+    {
+     "text": "我们与蒙古全部21个省省长办公室的农业专家密切合作，在严冬时期以优惠价格供应饲料，并为牧民组织培训。"
+    },
+    {
+     "text": "在非营利环保方面，我们向蒙古戈壁熊保护项目和布加特野生动物繁育中心捐赠饲料，并长期以优惠价格为联合国及韩国国际协力团（KOICA）面向牧民的粮食与饲料项目供货。"
+    }
+   ],
+   "ctaHeading": "想与我们合作吗？",
+   "ctaLede": "欢迎联系我们，探讨供应、经销或采购合作事宜。",
+   "ctaButton": "联系我们"
+  },
+  "contact": {
+   "hero": {
+    "eyebrow": "联系方式",
+    "title": "期待与您合作",
+    "lede": "无论您是希望采购认证饲料与种子，还是探讨经销合作——我们都期待听到您的想法。"
+   },
+   "infoHeading": "期待与您合作",
+   "formHeading": "给我们留言",
+   "formIntro": "我们通常会在一个工作日内回复。",
+   "labels": {
+    "name": "姓名",
+    "email": "邮箱",
+    "phone": "电话",
+    "message": "留言内容"
+   },
+   "submit": "发送留言"
+  },
+  "langLabels": [
+   "МН",
+   "EN",
+   "中文"
+  ]
+ }
+}
